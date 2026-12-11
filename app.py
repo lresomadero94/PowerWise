@@ -6,6 +6,47 @@ import plotly.express as px
 import plotly.graph_objects as go
 from analytics import prepare,regression,forecast,FEATURES
 st.set_page_config(page_title='PowerWise | Energy Intelligence',page_icon='⚡',layout='wide')
+st.markdown("""
+<style>
+    .stApp {
+        background-color: #F4F7FA;
+    }
+
+    [data-testid="stSidebar"] {
+        background-color: #162F46;
+    }
+
+    [data-testid="stSidebar"] p,
+    [data-testid="stSidebar"] label,
+    [data-testid="stSidebar"] h2 {
+        color: #FFFFFF;
+    }
+
+    [data-testid="stMetric"] {
+        background-color: #FFFFFF;
+        border: 1px solid #DCE5ED;
+        border-left: 5px solid #168578;
+        padding: 20px;
+        border-radius: 12px;
+        box-shadow: 0 3px 8px #00000008;
+    }
+
+    [data-testid="stMetricValue"] {
+        color: #168578;
+        font-weight: 700;
+    }
+
+    h1, h2, h3 {
+        color: #162F46;
+    }
+
+    .stPlotlyChart {
+        background-color: #FFFFFF;
+        padding: 15px;
+        border-radius: 12px;
+    }
+</style>
+""", unsafe_allow_html=True)
 st.title('⚡ PowerWise | Household Energy Intelligence')
 st.caption('Lawrence C. Resomadero • BSIS • Agusan del Sur State University • Proposed locale: Sta. Cruz, Rosario, Agusan del Sur')
 BASE=Path(__file__).parent
