@@ -8,7 +8,6 @@ from analytics import prepare,regression,forecast,FEATURES
 st.set_page_config(page_title='PowerWise | Energy Intelligence',page_icon='⚡',layout='wide')
 st.title('⚡ PowerWise | Household Energy Intelligence')
 st.caption('Lawrence C. Resomadero • BSIS • Agusan del Sur State University • Proposed locale: Sta. Cruz, Rosario, Agusan del Sur')
-st.warning('DEMONSTRATION: Bundled data are synthetic, not actual household records or tariffs. Model scores are not real-world evidence. Do not upload identifiable records to a public app.')
 BASE=Path(__file__).parent
 @st.cache_data
 def load(): return tuple(pd.read_csv(BASE/f) for f in ['households.csv','appliances.csv','monthly_bills.csv'])
