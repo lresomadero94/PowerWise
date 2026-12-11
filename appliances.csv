@@ -1,0 +1,1751 @@
+household_id,appliance_type,quantity,rated_watts,daily_hours,duty_factor,data_status
+H001,Air conditioner,0,950,3.319,0.7,synthetic
+H001,Refrigerator,1,120,24.0,0.35,synthetic
+H001,Electric fan,1,55,7.544,1.0,synthetic
+H001,Lighting,10,9,3.495,1.0,synthetic
+H001,Television,2,80,2.375,1.0,synthetic
+H001,Rice cooker,1,650,1.128,0.8,synthetic
+H001,Other plug loads,1,100,8.549,1.0,synthetic
+H002,Air conditioner,0,950,6.452,0.7,synthetic
+H002,Refrigerator,2,120,24.0,0.35,synthetic
+H002,Electric fan,1,55,7.698,1.0,synthetic
+H002,Lighting,6,9,6.039,1.0,synthetic
+H002,Television,1,80,3.296,1.0,synthetic
+H002,Rice cooker,1,650,1.173,0.8,synthetic
+H002,Other plug loads,1,100,4.304,1.0,synthetic
+H003,Air conditioner,0,950,6.184,0.7,synthetic
+H003,Refrigerator,1,120,24.0,0.35,synthetic
+H003,Electric fan,3,55,10.093,1.0,synthetic
+H003,Lighting,7,9,5.447,1.0,synthetic
+H003,Television,2,80,4.299,1.0,synthetic
+H003,Rice cooker,1,650,0.884,0.8,synthetic
+H003,Other plug loads,1,100,3.579,1.0,synthetic
+H004,Air conditioner,1,950,8.43,0.7,synthetic
+H004,Refrigerator,1,120,24.0,0.35,synthetic
+H004,Electric fan,5,55,6.386,1.0,synthetic
+H004,Lighting,4,9,5.115,1.0,synthetic
+H004,Television,1,80,3.659,1.0,synthetic
+H004,Rice cooker,1,650,1.191,0.8,synthetic
+H004,Other plug loads,1,100,4.281,1.0,synthetic
+H005,Air conditioner,0,950,8.144,0.7,synthetic
+H005,Refrigerator,1,120,24.0,0.35,synthetic
+H005,Electric fan,4,55,5.824,1.0,synthetic
+H005,Lighting,5,9,3.512,1.0,synthetic
+H005,Television,2,80,4.46,1.0,synthetic
+H005,Rice cooker,1,650,0.714,0.8,synthetic
+H005,Other plug loads,1,100,3.073,1.0,synthetic
+H006,Air conditioner,1,950,4.298,0.7,synthetic
+H006,Refrigerator,1,120,24.0,0.35,synthetic
+H006,Electric fan,2,55,9.591,1.0,synthetic
+H006,Lighting,10,9,5.697,1.0,synthetic
+H006,Television,1,80,4.166,1.0,synthetic
+H006,Rice cooker,1,650,1.104,0.8,synthetic
+H006,Other plug loads,1,100,3.368,1.0,synthetic
+H007,Air conditioner,0,950,4.779,0.7,synthetic
+H007,Refrigerator,1,120,24.0,0.35,synthetic
+H007,Electric fan,5,55,5.616,1.0,synthetic
+H007,Lighting,8,9,4.026,1.0,synthetic
+H007,Television,2,80,4.625,1.0,synthetic
+H007,Rice cooker,1,650,0.856,0.8,synthetic
+H007,Other plug loads,1,100,3.832,1.0,synthetic
+H008,Air conditioner,0,950,3.892,0.7,synthetic
+H008,Refrigerator,1,120,24.0,0.35,synthetic
+H008,Electric fan,2,55,6.22,1.0,synthetic
+H008,Lighting,3,9,6.522,1.0,synthetic
+H008,Television,0,80,5.145,1.0,synthetic
+H008,Rice cooker,1,650,0.769,0.8,synthetic
+H008,Other plug loads,1,100,8.997,1.0,synthetic
+H009,Air conditioner,0,950,8.1,0.7,synthetic
+H009,Refrigerator,1,120,24.0,0.35,synthetic
+H009,Electric fan,4,55,7.835,1.0,synthetic
+H009,Lighting,4,9,4.937,1.0,synthetic
+H009,Television,0,80,2.121,1.0,synthetic
+H009,Rice cooker,1,650,0.846,0.8,synthetic
+H009,Other plug loads,1,100,6.965,1.0,synthetic
+H010,Air conditioner,0,950,8.763,0.7,synthetic
+H010,Refrigerator,1,120,24.0,0.35,synthetic
+H010,Electric fan,1,55,10.18,1.0,synthetic
+H010,Lighting,3,9,3.635,1.0,synthetic
+H010,Television,2,80,5.683,1.0,synthetic
+H010,Rice cooker,1,650,0.512,0.8,synthetic
+H010,Other plug loads,1,100,4.813,1.0,synthetic
+H011,Air conditioner,1,950,3.355,0.7,synthetic
+H011,Refrigerator,0,120,24.0,0.35,synthetic
+H011,Electric fan,4,55,9.001,1.0,synthetic
+H011,Lighting,10,9,5.257,1.0,synthetic
+H011,Television,2,80,4.221,1.0,synthetic
+H011,Rice cooker,1,650,1.188,0.8,synthetic
+H011,Other plug loads,1,100,5.028,1.0,synthetic
+H012,Air conditioner,0,950,6.022,0.7,synthetic
+H012,Refrigerator,1,120,24.0,0.35,synthetic
+H012,Electric fan,3,55,7.622,1.0,synthetic
+H012,Lighting,5,9,4.188,1.0,synthetic
+H012,Television,0,80,2.712,1.0,synthetic
+H012,Rice cooker,1,650,1.104,0.8,synthetic
+H012,Other plug loads,1,100,8.52,1.0,synthetic
+H013,Air conditioner,1,950,6.467,0.7,synthetic
+H013,Refrigerator,2,120,24.0,0.35,synthetic
+H013,Electric fan,4,55,7.46,1.0,synthetic
+H013,Lighting,7,9,4.298,1.0,synthetic
+H013,Television,2,80,5.419,1.0,synthetic
+H013,Rice cooker,1,650,1.059,0.8,synthetic
+H013,Other plug loads,1,100,3.86,1.0,synthetic
+H014,Air conditioner,0,950,6.084,0.7,synthetic
+H014,Refrigerator,1,120,24.0,0.35,synthetic
+H014,Electric fan,5,55,7.267,1.0,synthetic
+H014,Lighting,5,9,3.063,1.0,synthetic
+H014,Television,2,80,3.315,1.0,synthetic
+H014,Rice cooker,1,650,0.777,0.8,synthetic
+H014,Other plug loads,1,100,8.94,1.0,synthetic
+H015,Air conditioner,0,950,3.739,0.7,synthetic
+H015,Refrigerator,1,120,24.0,0.35,synthetic
+H015,Electric fan,4,55,7.957,1.0,synthetic
+H015,Lighting,7,9,6.601,1.0,synthetic
+H015,Television,0,80,4.965,1.0,synthetic
+H015,Rice cooker,1,650,1.183,0.8,synthetic
+H015,Other plug loads,1,100,8.961,1.0,synthetic
+H016,Air conditioner,1,950,6.723,0.7,synthetic
+H016,Refrigerator,1,120,24.0,0.35,synthetic
+H016,Electric fan,2,55,4.07,1.0,synthetic
+H016,Lighting,4,9,5.637,1.0,synthetic
+H016,Television,1,80,4.254,1.0,synthetic
+H016,Rice cooker,1,650,1.032,0.8,synthetic
+H016,Other plug loads,1,100,5.885,1.0,synthetic
+H017,Air conditioner,1,950,5.734,0.7,synthetic
+H017,Refrigerator,1,120,24.0,0.35,synthetic
+H017,Electric fan,3,55,9.204,1.0,synthetic
+H017,Lighting,3,9,3.647,1.0,synthetic
+H017,Television,2,80,5.108,1.0,synthetic
+H017,Rice cooker,1,650,0.627,0.8,synthetic
+H017,Other plug loads,1,100,8.161,1.0,synthetic
+H018,Air conditioner,1,950,8.93,0.7,synthetic
+H018,Refrigerator,1,120,24.0,0.35,synthetic
+H018,Electric fan,1,55,8.521,1.0,synthetic
+H018,Lighting,7,9,6.708,1.0,synthetic
+H018,Television,2,80,3.256,1.0,synthetic
+H018,Rice cooker,1,650,0.727,0.8,synthetic
+H018,Other plug loads,1,100,4.666,1.0,synthetic
+H019,Air conditioner,1,950,3.015,0.7,synthetic
+H019,Refrigerator,1,120,24.0,0.35,synthetic
+H019,Electric fan,2,55,7.347,1.0,synthetic
+H019,Lighting,8,9,3.847,1.0,synthetic
+H019,Television,0,80,2.975,1.0,synthetic
+H019,Rice cooker,1,650,0.968,0.8,synthetic
+H019,Other plug loads,1,100,8.53,1.0,synthetic
+H020,Air conditioner,0,950,8.851,0.7,synthetic
+H020,Refrigerator,1,120,24.0,0.35,synthetic
+H020,Electric fan,5,55,6.121,1.0,synthetic
+H020,Lighting,10,9,4.823,1.0,synthetic
+H020,Television,0,80,2.016,1.0,synthetic
+H020,Rice cooker,1,650,0.672,0.8,synthetic
+H020,Other plug loads,1,100,6.025,1.0,synthetic
+H021,Air conditioner,0,950,6.109,0.7,synthetic
+H021,Refrigerator,0,120,24.0,0.35,synthetic
+H021,Electric fan,3,55,10.281,1.0,synthetic
+H021,Lighting,10,9,4.155,1.0,synthetic
+H021,Television,0,80,3.477,1.0,synthetic
+H021,Rice cooker,1,650,1.188,0.8,synthetic
+H021,Other plug loads,1,100,3.867,1.0,synthetic
+H022,Air conditioner,0,950,8.682,0.7,synthetic
+H022,Refrigerator,1,120,24.0,0.35,synthetic
+H022,Electric fan,3,55,4.686,1.0,synthetic
+H022,Lighting,4,9,6.535,1.0,synthetic
+H022,Television,1,80,2.668,1.0,synthetic
+H022,Rice cooker,1,650,1.166,0.8,synthetic
+H022,Other plug loads,1,100,7.127,1.0,synthetic
+H023,Air conditioner,1,950,4.195,0.7,synthetic
+H023,Refrigerator,1,120,24.0,0.35,synthetic
+H023,Electric fan,4,55,9.231,1.0,synthetic
+H023,Lighting,10,9,5.339,1.0,synthetic
+H023,Television,0,80,4.56,1.0,synthetic
+H023,Rice cooker,1,650,1.095,0.8,synthetic
+H023,Other plug loads,1,100,4.379,1.0,synthetic
+H024,Air conditioner,0,950,3.741,0.7,synthetic
+H024,Refrigerator,1,120,24.0,0.35,synthetic
+H024,Electric fan,2,55,10.319,1.0,synthetic
+H024,Lighting,10,9,5.635,1.0,synthetic
+H024,Television,1,80,4.548,1.0,synthetic
+H024,Rice cooker,1,650,0.542,0.8,synthetic
+H024,Other plug loads,1,100,6.794,1.0,synthetic
+H025,Air conditioner,0,950,6.856,0.7,synthetic
+H025,Refrigerator,2,120,24.0,0.35,synthetic
+H025,Electric fan,2,55,10.458,1.0,synthetic
+H025,Lighting,5,9,6.511,1.0,synthetic
+H025,Television,0,80,2.048,1.0,synthetic
+H025,Rice cooker,1,650,1.049,0.8,synthetic
+H025,Other plug loads,1,100,6.978,1.0,synthetic
+H026,Air conditioner,0,950,7.961,0.7,synthetic
+H026,Refrigerator,1,120,24.0,0.35,synthetic
+H026,Electric fan,3,55,5.336,1.0,synthetic
+H026,Lighting,6,9,6.762,1.0,synthetic
+H026,Television,1,80,5.871,1.0,synthetic
+H026,Rice cooker,1,650,1.091,0.8,synthetic
+H026,Other plug loads,1,100,4.639,1.0,synthetic
+H027,Air conditioner,1,950,8.006,0.7,synthetic
+H027,Refrigerator,1,120,24.0,0.35,synthetic
+H027,Electric fan,2,55,9.954,1.0,synthetic
+H027,Lighting,9,9,6.843,1.0,synthetic
+H027,Television,1,80,4.918,1.0,synthetic
+H027,Rice cooker,1,650,1.071,0.8,synthetic
+H027,Other plug loads,1,100,4.064,1.0,synthetic
+H028,Air conditioner,2,950,4.514,0.7,synthetic
+H028,Refrigerator,1,120,24.0,0.35,synthetic
+H028,Electric fan,4,55,4.78,1.0,synthetic
+H028,Lighting,5,9,6.677,1.0,synthetic
+H028,Television,2,80,2.094,1.0,synthetic
+H028,Rice cooker,1,650,0.597,0.8,synthetic
+H028,Other plug loads,1,100,6.655,1.0,synthetic
+H029,Air conditioner,2,950,7.38,0.7,synthetic
+H029,Refrigerator,1,120,24.0,0.35,synthetic
+H029,Electric fan,4,55,9.232,1.0,synthetic
+H029,Lighting,7,9,6.727,1.0,synthetic
+H029,Television,1,80,3.498,1.0,synthetic
+H029,Rice cooker,1,650,0.905,0.8,synthetic
+H029,Other plug loads,1,100,4.767,1.0,synthetic
+H030,Air conditioner,2,950,7.734,0.7,synthetic
+H030,Refrigerator,1,120,24.0,0.35,synthetic
+H030,Electric fan,3,55,10.621,1.0,synthetic
+H030,Lighting,4,9,6.443,1.0,synthetic
+H030,Television,2,80,2.642,1.0,synthetic
+H030,Rice cooker,1,650,0.511,0.8,synthetic
+H030,Other plug loads,1,100,8.625,1.0,synthetic
+H031,Air conditioner,1,950,3.697,0.7,synthetic
+H031,Refrigerator,0,120,24.0,0.35,synthetic
+H031,Electric fan,2,55,4.435,1.0,synthetic
+H031,Lighting,9,9,3.758,1.0,synthetic
+H031,Television,2,80,4.533,1.0,synthetic
+H031,Rice cooker,1,650,1.155,0.8,synthetic
+H031,Other plug loads,1,100,4.959,1.0,synthetic
+H032,Air conditioner,0,950,8.971,0.7,synthetic
+H032,Refrigerator,1,120,24.0,0.35,synthetic
+H032,Electric fan,1,55,6.097,1.0,synthetic
+H032,Lighting,10,9,4.27,1.0,synthetic
+H032,Television,0,80,4.121,1.0,synthetic
+H032,Rice cooker,1,650,1.02,0.8,synthetic
+H032,Other plug loads,1,100,7.173,1.0,synthetic
+H033,Air conditioner,1,950,3.116,0.7,synthetic
+H033,Refrigerator,1,120,24.0,0.35,synthetic
+H033,Electric fan,2,55,4.711,1.0,synthetic
+H033,Lighting,4,9,5.422,1.0,synthetic
+H033,Television,2,80,5.149,1.0,synthetic
+H033,Rice cooker,1,650,1.02,0.8,synthetic
+H033,Other plug loads,1,100,6.331,1.0,synthetic
+H034,Air conditioner,1,950,4.582,0.7,synthetic
+H034,Refrigerator,1,120,24.0,0.35,synthetic
+H034,Electric fan,3,55,10.543,1.0,synthetic
+H034,Lighting,8,9,3.26,1.0,synthetic
+H034,Television,0,80,2.757,1.0,synthetic
+H034,Rice cooker,1,650,0.987,0.8,synthetic
+H034,Other plug loads,1,100,3.242,1.0,synthetic
+H035,Air conditioner,1,950,6.134,0.7,synthetic
+H035,Refrigerator,1,120,24.0,0.35,synthetic
+H035,Electric fan,1,55,5.9,1.0,synthetic
+H035,Lighting,10,9,4.111,1.0,synthetic
+H035,Television,1,80,4.854,1.0,synthetic
+H035,Rice cooker,1,650,0.927,0.8,synthetic
+H035,Other plug loads,1,100,3.489,1.0,synthetic
+H036,Air conditioner,0,950,7.955,0.7,synthetic
+H036,Refrigerator,1,120,24.0,0.35,synthetic
+H036,Electric fan,2,55,8.69,1.0,synthetic
+H036,Lighting,10,9,3.457,1.0,synthetic
+H036,Television,0,80,4.545,1.0,synthetic
+H036,Rice cooker,1,650,0.74,0.8,synthetic
+H036,Other plug loads,1,100,7.862,1.0,synthetic
+H037,Air conditioner,1,950,8.366,0.7,synthetic
+H037,Refrigerator,0,120,24.0,0.35,synthetic
+H037,Electric fan,4,55,8.043,1.0,synthetic
+H037,Lighting,6,9,4.088,1.0,synthetic
+H037,Television,0,80,4.744,1.0,synthetic
+H037,Rice cooker,1,650,0.584,0.8,synthetic
+H037,Other plug loads,1,100,7.389,1.0,synthetic
+H038,Air conditioner,0,950,6.789,0.7,synthetic
+H038,Refrigerator,1,120,24.0,0.35,synthetic
+H038,Electric fan,5,55,10.662,1.0,synthetic
+H038,Lighting,7,9,5.025,1.0,synthetic
+H038,Television,2,80,2.726,1.0,synthetic
+H038,Rice cooker,1,650,0.684,0.8,synthetic
+H038,Other plug loads,1,100,5.927,1.0,synthetic
+H039,Air conditioner,0,950,7.58,0.7,synthetic
+H039,Refrigerator,1,120,24.0,0.35,synthetic
+H039,Electric fan,1,55,10.839,1.0,synthetic
+H039,Lighting,4,9,5.908,1.0,synthetic
+H039,Television,1,80,2.215,1.0,synthetic
+H039,Rice cooker,1,650,0.902,0.8,synthetic
+H039,Other plug loads,1,100,6.792,1.0,synthetic
+H040,Air conditioner,1,950,7.658,0.7,synthetic
+H040,Refrigerator,1,120,24.0,0.35,synthetic
+H040,Electric fan,1,55,8.179,1.0,synthetic
+H040,Lighting,3,9,5.844,1.0,synthetic
+H040,Television,1,80,2.914,1.0,synthetic
+H040,Rice cooker,1,650,0.541,0.8,synthetic
+H040,Other plug loads,1,100,8.481,1.0,synthetic
+H041,Air conditioner,0,950,5.626,0.7,synthetic
+H041,Refrigerator,1,120,24.0,0.35,synthetic
+H041,Electric fan,2,55,4.402,1.0,synthetic
+H041,Lighting,8,9,5.212,1.0,synthetic
+H041,Television,0,80,3.955,1.0,synthetic
+H041,Rice cooker,1,650,1.189,0.8,synthetic
+H041,Other plug loads,1,100,3.34,1.0,synthetic
+H042,Air conditioner,0,950,7.045,0.7,synthetic
+H042,Refrigerator,1,120,24.0,0.35,synthetic
+H042,Electric fan,2,55,4.768,1.0,synthetic
+H042,Lighting,4,9,6.093,1.0,synthetic
+H042,Television,0,80,4.498,1.0,synthetic
+H042,Rice cooker,1,650,0.53,0.8,synthetic
+H042,Other plug loads,1,100,7.533,1.0,synthetic
+H043,Air conditioner,1,950,5.398,0.7,synthetic
+H043,Refrigerator,1,120,24.0,0.35,synthetic
+H043,Electric fan,2,55,4.418,1.0,synthetic
+H043,Lighting,7,9,6.232,1.0,synthetic
+H043,Television,2,80,4.322,1.0,synthetic
+H043,Rice cooker,1,650,0.545,0.8,synthetic
+H043,Other plug loads,1,100,6.858,1.0,synthetic
+H044,Air conditioner,1,950,7.917,0.7,synthetic
+H044,Refrigerator,1,120,24.0,0.35,synthetic
+H044,Electric fan,1,55,9.119,1.0,synthetic
+H044,Lighting,6,9,4.029,1.0,synthetic
+H044,Television,0,80,3.705,1.0,synthetic
+H044,Rice cooker,1,650,0.505,0.8,synthetic
+H044,Other plug loads,1,100,8.139,1.0,synthetic
+H045,Air conditioner,1,950,3.483,0.7,synthetic
+H045,Refrigerator,1,120,24.0,0.35,synthetic
+H045,Electric fan,1,55,9.467,1.0,synthetic
+H045,Lighting,4,9,3.666,1.0,synthetic
+H045,Television,1,80,3.011,1.0,synthetic
+H045,Rice cooker,1,650,0.64,0.8,synthetic
+H045,Other plug loads,1,100,4.714,1.0,synthetic
+H046,Air conditioner,0,950,3.003,0.7,synthetic
+H046,Refrigerator,1,120,24.0,0.35,synthetic
+H046,Electric fan,4,55,10.346,1.0,synthetic
+H046,Lighting,9,9,3.652,1.0,synthetic
+H046,Television,1,80,2.319,1.0,synthetic
+H046,Rice cooker,1,650,0.821,0.8,synthetic
+H046,Other plug loads,1,100,7.968,1.0,synthetic
+H047,Air conditioner,1,950,7.015,0.7,synthetic
+H047,Refrigerator,1,120,24.0,0.35,synthetic
+H047,Electric fan,1,55,4.415,1.0,synthetic
+H047,Lighting,8,9,5.993,1.0,synthetic
+H047,Television,2,80,5.784,1.0,synthetic
+H047,Rice cooker,1,650,0.522,0.8,synthetic
+H047,Other plug loads,1,100,8.626,1.0,synthetic
+H048,Air conditioner,0,950,3.321,0.7,synthetic
+H048,Refrigerator,1,120,24.0,0.35,synthetic
+H048,Electric fan,3,55,5.443,1.0,synthetic
+H048,Lighting,6,9,5.136,1.0,synthetic
+H048,Television,0,80,3.458,1.0,synthetic
+H048,Rice cooker,1,650,0.936,0.8,synthetic
+H048,Other plug loads,1,100,6.636,1.0,synthetic
+H049,Air conditioner,1,950,4.255,0.7,synthetic
+H049,Refrigerator,1,120,24.0,0.35,synthetic
+H049,Electric fan,2,55,9.558,1.0,synthetic
+H049,Lighting,5,9,4.504,1.0,synthetic
+H049,Television,0,80,3.664,1.0,synthetic
+H049,Rice cooker,1,650,0.928,0.8,synthetic
+H049,Other plug loads,1,100,5.8,1.0,synthetic
+H050,Air conditioner,1,950,3.497,0.7,synthetic
+H050,Refrigerator,1,120,24.0,0.35,synthetic
+H050,Electric fan,2,55,9.15,1.0,synthetic
+H050,Lighting,4,9,3.792,1.0,synthetic
+H050,Television,1,80,2.619,1.0,synthetic
+H050,Rice cooker,1,650,1.05,0.8,synthetic
+H050,Other plug loads,1,100,4.966,1.0,synthetic
+H051,Air conditioner,2,950,3.882,0.7,synthetic
+H051,Refrigerator,1,120,24.0,0.35,synthetic
+H051,Electric fan,2,55,7.049,1.0,synthetic
+H051,Lighting,10,9,6.299,1.0,synthetic
+H051,Television,2,80,4.713,1.0,synthetic
+H051,Rice cooker,1,650,1.148,0.8,synthetic
+H051,Other plug loads,1,100,6.96,1.0,synthetic
+H052,Air conditioner,0,950,5.33,0.7,synthetic
+H052,Refrigerator,1,120,24.0,0.35,synthetic
+H052,Electric fan,4,55,8.381,1.0,synthetic
+H052,Lighting,9,9,6.514,1.0,synthetic
+H052,Television,1,80,3.121,1.0,synthetic
+H052,Rice cooker,1,650,0.953,0.8,synthetic
+H052,Other plug loads,1,100,6.683,1.0,synthetic
+H053,Air conditioner,1,950,8.953,0.7,synthetic
+H053,Refrigerator,1,120,24.0,0.35,synthetic
+H053,Electric fan,5,55,8.542,1.0,synthetic
+H053,Lighting,8,9,3.673,1.0,synthetic
+H053,Television,0,80,4.024,1.0,synthetic
+H053,Rice cooker,1,650,0.572,0.8,synthetic
+H053,Other plug loads,1,100,4.352,1.0,synthetic
+H054,Air conditioner,1,950,3.951,0.7,synthetic
+H054,Refrigerator,0,120,24.0,0.35,synthetic
+H054,Electric fan,3,55,4.204,1.0,synthetic
+H054,Lighting,3,9,4.324,1.0,synthetic
+H054,Television,2,80,2.635,1.0,synthetic
+H054,Rice cooker,1,650,0.861,0.8,synthetic
+H054,Other plug loads,1,100,6.602,1.0,synthetic
+H055,Air conditioner,0,950,5.567,0.7,synthetic
+H055,Refrigerator,1,120,24.0,0.35,synthetic
+H055,Electric fan,4,55,9.343,1.0,synthetic
+H055,Lighting,6,9,3.574,1.0,synthetic
+H055,Television,2,80,4.331,1.0,synthetic
+H055,Rice cooker,1,650,0.524,0.8,synthetic
+H055,Other plug loads,1,100,8.331,1.0,synthetic
+H056,Air conditioner,0,950,3.618,0.7,synthetic
+H056,Refrigerator,1,120,24.0,0.35,synthetic
+H056,Electric fan,1,55,8.077,1.0,synthetic
+H056,Lighting,3,9,3.618,1.0,synthetic
+H056,Television,2,80,2.422,1.0,synthetic
+H056,Rice cooker,1,650,0.681,0.8,synthetic
+H056,Other plug loads,1,100,3.309,1.0,synthetic
+H057,Air conditioner,1,950,4.201,0.7,synthetic
+H057,Refrigerator,1,120,24.0,0.35,synthetic
+H057,Electric fan,2,55,7.716,1.0,synthetic
+H057,Lighting,6,9,6.161,1.0,synthetic
+H057,Television,0,80,2.626,1.0,synthetic
+H057,Rice cooker,1,650,0.818,0.8,synthetic
+H057,Other plug loads,1,100,8.316,1.0,synthetic
+H058,Air conditioner,2,950,5.827,0.7,synthetic
+H058,Refrigerator,1,120,24.0,0.35,synthetic
+H058,Electric fan,2,55,5.812,1.0,synthetic
+H058,Lighting,4,9,4.143,1.0,synthetic
+H058,Television,0,80,5.369,1.0,synthetic
+H058,Rice cooker,1,650,0.683,0.8,synthetic
+H058,Other plug loads,1,100,6.623,1.0,synthetic
+H059,Air conditioner,2,950,4.171,0.7,synthetic
+H059,Refrigerator,0,120,24.0,0.35,synthetic
+H059,Electric fan,3,55,7.411,1.0,synthetic
+H059,Lighting,6,9,6.283,1.0,synthetic
+H059,Television,1,80,3.039,1.0,synthetic
+H059,Rice cooker,1,650,1.119,0.8,synthetic
+H059,Other plug loads,1,100,6.875,1.0,synthetic
+H060,Air conditioner,1,950,3.047,0.7,synthetic
+H060,Refrigerator,1,120,24.0,0.35,synthetic
+H060,Electric fan,1,55,9.076,1.0,synthetic
+H060,Lighting,8,9,3.767,1.0,synthetic
+H060,Television,2,80,4.288,1.0,synthetic
+H060,Rice cooker,1,650,1.169,0.8,synthetic
+H060,Other plug loads,1,100,7.097,1.0,synthetic
+H061,Air conditioner,2,950,5.515,0.7,synthetic
+H061,Refrigerator,1,120,24.0,0.35,synthetic
+H061,Electric fan,5,55,7.183,1.0,synthetic
+H061,Lighting,6,9,3.716,1.0,synthetic
+H061,Television,1,80,2.929,1.0,synthetic
+H061,Rice cooker,1,650,0.991,0.8,synthetic
+H061,Other plug loads,1,100,6.099,1.0,synthetic
+H062,Air conditioner,2,950,5.441,0.7,synthetic
+H062,Refrigerator,1,120,24.0,0.35,synthetic
+H062,Electric fan,2,55,8.204,1.0,synthetic
+H062,Lighting,5,9,3.137,1.0,synthetic
+H062,Television,2,80,5.46,1.0,synthetic
+H062,Rice cooker,1,650,0.679,0.8,synthetic
+H062,Other plug loads,1,100,6.437,1.0,synthetic
+H063,Air conditioner,0,950,4.634,0.7,synthetic
+H063,Refrigerator,1,120,24.0,0.35,synthetic
+H063,Electric fan,3,55,10.108,1.0,synthetic
+H063,Lighting,9,9,3.524,1.0,synthetic
+H063,Television,1,80,2.952,1.0,synthetic
+H063,Rice cooker,1,650,0.603,0.8,synthetic
+H063,Other plug loads,1,100,4.641,1.0,synthetic
+H064,Air conditioner,0,950,6.597,0.7,synthetic
+H064,Refrigerator,1,120,24.0,0.35,synthetic
+H064,Electric fan,2,55,4.105,1.0,synthetic
+H064,Lighting,5,9,5.919,1.0,synthetic
+H064,Television,2,80,4.195,1.0,synthetic
+H064,Rice cooker,1,650,0.549,0.8,synthetic
+H064,Other plug loads,1,100,8.936,1.0,synthetic
+H065,Air conditioner,0,950,8.684,0.7,synthetic
+H065,Refrigerator,1,120,24.0,0.35,synthetic
+H065,Electric fan,1,55,7.547,1.0,synthetic
+H065,Lighting,9,9,5.695,1.0,synthetic
+H065,Television,2,80,4.484,1.0,synthetic
+H065,Rice cooker,1,650,0.994,0.8,synthetic
+H065,Other plug loads,1,100,3.335,1.0,synthetic
+H066,Air conditioner,0,950,7.77,0.7,synthetic
+H066,Refrigerator,1,120,24.0,0.35,synthetic
+H066,Electric fan,4,55,6.13,1.0,synthetic
+H066,Lighting,6,9,4.501,1.0,synthetic
+H066,Television,1,80,5.881,1.0,synthetic
+H066,Rice cooker,1,650,1.028,0.8,synthetic
+H066,Other plug loads,1,100,8.071,1.0,synthetic
+H067,Air conditioner,2,950,4.597,0.7,synthetic
+H067,Refrigerator,1,120,24.0,0.35,synthetic
+H067,Electric fan,1,55,7.98,1.0,synthetic
+H067,Lighting,3,9,3.958,1.0,synthetic
+H067,Television,0,80,4.331,1.0,synthetic
+H067,Rice cooker,1,650,1.055,0.8,synthetic
+H067,Other plug loads,1,100,8.031,1.0,synthetic
+H068,Air conditioner,0,950,4.865,0.7,synthetic
+H068,Refrigerator,1,120,24.0,0.35,synthetic
+H068,Electric fan,1,55,4.309,1.0,synthetic
+H068,Lighting,3,9,3.224,1.0,synthetic
+H068,Television,1,80,3.581,1.0,synthetic
+H068,Rice cooker,1,650,1.177,0.8,synthetic
+H068,Other plug loads,1,100,6.425,1.0,synthetic
+H069,Air conditioner,0,950,3.213,0.7,synthetic
+H069,Refrigerator,1,120,24.0,0.35,synthetic
+H069,Electric fan,2,55,4.668,1.0,synthetic
+H069,Lighting,8,9,3.061,1.0,synthetic
+H069,Television,1,80,2.639,1.0,synthetic
+H069,Rice cooker,1,650,1.077,0.8,synthetic
+H069,Other plug loads,1,100,8.405,1.0,synthetic
+H070,Air conditioner,0,950,8.272,0.7,synthetic
+H070,Refrigerator,1,120,24.0,0.35,synthetic
+H070,Electric fan,2,55,7.329,1.0,synthetic
+H070,Lighting,10,9,6.033,1.0,synthetic
+H070,Television,0,80,2.068,1.0,synthetic
+H070,Rice cooker,1,650,1.124,0.8,synthetic
+H070,Other plug loads,1,100,3.417,1.0,synthetic
+H071,Air conditioner,1,950,8.148,0.7,synthetic
+H071,Refrigerator,1,120,24.0,0.35,synthetic
+H071,Electric fan,1,55,6.52,1.0,synthetic
+H071,Lighting,3,9,6.27,1.0,synthetic
+H071,Television,1,80,4.603,1.0,synthetic
+H071,Rice cooker,1,650,0.572,0.8,synthetic
+H071,Other plug loads,1,100,8.494,1.0,synthetic
+H072,Air conditioner,0,950,6.162,0.7,synthetic
+H072,Refrigerator,1,120,24.0,0.35,synthetic
+H072,Electric fan,2,55,5.887,1.0,synthetic
+H072,Lighting,3,9,5.271,1.0,synthetic
+H072,Television,0,80,2.486,1.0,synthetic
+H072,Rice cooker,1,650,0.868,0.8,synthetic
+H072,Other plug loads,1,100,5.419,1.0,synthetic
+H073,Air conditioner,0,950,6.841,0.7,synthetic
+H073,Refrigerator,2,120,24.0,0.35,synthetic
+H073,Electric fan,5,55,6.0,1.0,synthetic
+H073,Lighting,6,9,3.902,1.0,synthetic
+H073,Television,1,80,3.627,1.0,synthetic
+H073,Rice cooker,1,650,0.964,0.8,synthetic
+H073,Other plug loads,1,100,7.574,1.0,synthetic
+H074,Air conditioner,0,950,7.965,0.7,synthetic
+H074,Refrigerator,1,120,24.0,0.35,synthetic
+H074,Electric fan,5,55,8.967,1.0,synthetic
+H074,Lighting,3,9,4.32,1.0,synthetic
+H074,Television,1,80,2.08,1.0,synthetic
+H074,Rice cooker,1,650,0.624,0.8,synthetic
+H074,Other plug loads,1,100,7.933,1.0,synthetic
+H075,Air conditioner,1,950,4.887,0.7,synthetic
+H075,Refrigerator,1,120,24.0,0.35,synthetic
+H075,Electric fan,1,55,8.494,1.0,synthetic
+H075,Lighting,6,9,4.248,1.0,synthetic
+H075,Television,2,80,3.298,1.0,synthetic
+H075,Rice cooker,1,650,0.951,0.8,synthetic
+H075,Other plug loads,1,100,4.582,1.0,synthetic
+H076,Air conditioner,2,950,4.556,0.7,synthetic
+H076,Refrigerator,1,120,24.0,0.35,synthetic
+H076,Electric fan,1,55,8.992,1.0,synthetic
+H076,Lighting,8,9,6.147,1.0,synthetic
+H076,Television,2,80,5.33,1.0,synthetic
+H076,Rice cooker,1,650,1.022,0.8,synthetic
+H076,Other plug loads,1,100,6.859,1.0,synthetic
+H077,Air conditioner,1,950,3.821,0.7,synthetic
+H077,Refrigerator,1,120,24.0,0.35,synthetic
+H077,Electric fan,2,55,10.079,1.0,synthetic
+H077,Lighting,9,9,5.133,1.0,synthetic
+H077,Television,2,80,3.112,1.0,synthetic
+H077,Rice cooker,1,650,0.5,0.8,synthetic
+H077,Other plug loads,1,100,7.566,1.0,synthetic
+H078,Air conditioner,1,950,7.279,0.7,synthetic
+H078,Refrigerator,1,120,24.0,0.35,synthetic
+H078,Electric fan,1,55,10.975,1.0,synthetic
+H078,Lighting,4,9,5.164,1.0,synthetic
+H078,Television,2,80,3.207,1.0,synthetic
+H078,Rice cooker,1,650,1.178,0.8,synthetic
+H078,Other plug loads,1,100,3.619,1.0,synthetic
+H079,Air conditioner,0,950,6.871,0.7,synthetic
+H079,Refrigerator,0,120,24.0,0.35,synthetic
+H079,Electric fan,5,55,6.901,1.0,synthetic
+H079,Lighting,7,9,3.31,1.0,synthetic
+H079,Television,0,80,4.627,1.0,synthetic
+H079,Rice cooker,1,650,0.787,0.8,synthetic
+H079,Other plug loads,1,100,7.233,1.0,synthetic
+H080,Air conditioner,1,950,4.606,0.7,synthetic
+H080,Refrigerator,1,120,24.0,0.35,synthetic
+H080,Electric fan,1,55,10.233,1.0,synthetic
+H080,Lighting,4,9,5.263,1.0,synthetic
+H080,Television,2,80,2.078,1.0,synthetic
+H080,Rice cooker,1,650,0.938,0.8,synthetic
+H080,Other plug loads,1,100,7.682,1.0,synthetic
+H081,Air conditioner,0,950,5.699,0.7,synthetic
+H081,Refrigerator,1,120,24.0,0.35,synthetic
+H081,Electric fan,1,55,8.031,1.0,synthetic
+H081,Lighting,8,9,4.691,1.0,synthetic
+H081,Television,0,80,3.959,1.0,synthetic
+H081,Rice cooker,1,650,0.625,0.8,synthetic
+H081,Other plug loads,1,100,3.966,1.0,synthetic
+H082,Air conditioner,0,950,5.792,0.7,synthetic
+H082,Refrigerator,1,120,24.0,0.35,synthetic
+H082,Electric fan,2,55,7.031,1.0,synthetic
+H082,Lighting,4,9,4.372,1.0,synthetic
+H082,Television,1,80,5.414,1.0,synthetic
+H082,Rice cooker,1,650,1.2,0.8,synthetic
+H082,Other plug loads,1,100,7.044,1.0,synthetic
+H083,Air conditioner,1,950,5.198,0.7,synthetic
+H083,Refrigerator,1,120,24.0,0.35,synthetic
+H083,Electric fan,1,55,7.364,1.0,synthetic
+H083,Lighting,6,9,5.349,1.0,synthetic
+H083,Television,0,80,2.037,1.0,synthetic
+H083,Rice cooker,1,650,1.033,0.8,synthetic
+H083,Other plug loads,1,100,4.711,1.0,synthetic
+H084,Air conditioner,1,950,8.436,0.7,synthetic
+H084,Refrigerator,1,120,24.0,0.35,synthetic
+H084,Electric fan,2,55,5.919,1.0,synthetic
+H084,Lighting,10,9,5.598,1.0,synthetic
+H084,Television,1,80,3.433,1.0,synthetic
+H084,Rice cooker,1,650,0.69,0.8,synthetic
+H084,Other plug loads,1,100,5.353,1.0,synthetic
+H085,Air conditioner,0,950,4.166,0.7,synthetic
+H085,Refrigerator,1,120,24.0,0.35,synthetic
+H085,Electric fan,1,55,9.309,1.0,synthetic
+H085,Lighting,3,9,5.443,1.0,synthetic
+H085,Television,2,80,4.584,1.0,synthetic
+H085,Rice cooker,1,650,1.068,0.8,synthetic
+H085,Other plug loads,1,100,4.938,1.0,synthetic
+H086,Air conditioner,1,950,5.765,0.7,synthetic
+H086,Refrigerator,1,120,24.0,0.35,synthetic
+H086,Electric fan,1,55,9.835,1.0,synthetic
+H086,Lighting,9,9,3.822,1.0,synthetic
+H086,Television,0,80,2.492,1.0,synthetic
+H086,Rice cooker,1,650,0.73,0.8,synthetic
+H086,Other plug loads,1,100,5.554,1.0,synthetic
+H087,Air conditioner,0,950,4.03,0.7,synthetic
+H087,Refrigerator,1,120,24.0,0.35,synthetic
+H087,Electric fan,1,55,8.156,1.0,synthetic
+H087,Lighting,10,9,6.816,1.0,synthetic
+H087,Television,0,80,5.082,1.0,synthetic
+H087,Rice cooker,1,650,0.762,0.8,synthetic
+H087,Other plug loads,1,100,7.572,1.0,synthetic
+H088,Air conditioner,0,950,8.892,0.7,synthetic
+H088,Refrigerator,1,120,24.0,0.35,synthetic
+H088,Electric fan,4,55,9.447,1.0,synthetic
+H088,Lighting,3,9,6.105,1.0,synthetic
+H088,Television,0,80,2.367,1.0,synthetic
+H088,Rice cooker,1,650,0.814,0.8,synthetic
+H088,Other plug loads,1,100,4.429,1.0,synthetic
+H089,Air conditioner,0,950,8.18,0.7,synthetic
+H089,Refrigerator,1,120,24.0,0.35,synthetic
+H089,Electric fan,2,55,10.303,1.0,synthetic
+H089,Lighting,8,9,3.659,1.0,synthetic
+H089,Television,0,80,4.925,1.0,synthetic
+H089,Rice cooker,1,650,1.139,0.8,synthetic
+H089,Other plug loads,1,100,6.857,1.0,synthetic
+H090,Air conditioner,0,950,6.411,0.7,synthetic
+H090,Refrigerator,1,120,24.0,0.35,synthetic
+H090,Electric fan,2,55,6.397,1.0,synthetic
+H090,Lighting,3,9,4.167,1.0,synthetic
+H090,Television,0,80,3.264,1.0,synthetic
+H090,Rice cooker,1,650,0.524,0.8,synthetic
+H090,Other plug loads,1,100,8.116,1.0,synthetic
+H091,Air conditioner,0,950,7.586,0.7,synthetic
+H091,Refrigerator,1,120,24.0,0.35,synthetic
+H091,Electric fan,3,55,8.831,1.0,synthetic
+H091,Lighting,7,9,6.628,1.0,synthetic
+H091,Television,0,80,3.234,1.0,synthetic
+H091,Rice cooker,1,650,0.658,0.8,synthetic
+H091,Other plug loads,1,100,8.018,1.0,synthetic
+H092,Air conditioner,2,950,6.339,0.7,synthetic
+H092,Refrigerator,1,120,24.0,0.35,synthetic
+H092,Electric fan,1,55,7.218,1.0,synthetic
+H092,Lighting,10,9,3.255,1.0,synthetic
+H092,Television,0,80,3.448,1.0,synthetic
+H092,Rice cooker,1,650,0.799,0.8,synthetic
+H092,Other plug loads,1,100,8.009,1.0,synthetic
+H093,Air conditioner,0,950,8.681,0.7,synthetic
+H093,Refrigerator,1,120,24.0,0.35,synthetic
+H093,Electric fan,3,55,6.448,1.0,synthetic
+H093,Lighting,9,9,3.298,1.0,synthetic
+H093,Television,1,80,4.198,1.0,synthetic
+H093,Rice cooker,1,650,1.142,0.8,synthetic
+H093,Other plug loads,1,100,6.585,1.0,synthetic
+H094,Air conditioner,1,950,7.048,0.7,synthetic
+H094,Refrigerator,1,120,24.0,0.35,synthetic
+H094,Electric fan,4,55,7.179,1.0,synthetic
+H094,Lighting,6,9,4.242,1.0,synthetic
+H094,Television,0,80,4.666,1.0,synthetic
+H094,Rice cooker,1,650,0.994,0.8,synthetic
+H094,Other plug loads,1,100,5.126,1.0,synthetic
+H095,Air conditioner,0,950,8.254,0.7,synthetic
+H095,Refrigerator,1,120,24.0,0.35,synthetic
+H095,Electric fan,5,55,6.031,1.0,synthetic
+H095,Lighting,4,9,5.255,1.0,synthetic
+H095,Television,1,80,2.342,1.0,synthetic
+H095,Rice cooker,1,650,1.008,0.8,synthetic
+H095,Other plug loads,1,100,6.7,1.0,synthetic
+H096,Air conditioner,2,950,4.464,0.7,synthetic
+H096,Refrigerator,1,120,24.0,0.35,synthetic
+H096,Electric fan,3,55,5.471,1.0,synthetic
+H096,Lighting,10,9,4.406,1.0,synthetic
+H096,Television,1,80,3.698,1.0,synthetic
+H096,Rice cooker,1,650,0.514,0.8,synthetic
+H096,Other plug loads,1,100,7.453,1.0,synthetic
+H097,Air conditioner,0,950,8.387,0.7,synthetic
+H097,Refrigerator,1,120,24.0,0.35,synthetic
+H097,Electric fan,2,55,8.445,1.0,synthetic
+H097,Lighting,10,9,5.36,1.0,synthetic
+H097,Television,2,80,4.0,1.0,synthetic
+H097,Rice cooker,1,650,1.173,0.8,synthetic
+H097,Other plug loads,1,100,4.437,1.0,synthetic
+H098,Air conditioner,0,950,6.99,0.7,synthetic
+H098,Refrigerator,1,120,24.0,0.35,synthetic
+H098,Electric fan,1,55,6.064,1.0,synthetic
+H098,Lighting,7,9,4.448,1.0,synthetic
+H098,Television,0,80,4.078,1.0,synthetic
+H098,Rice cooker,1,650,0.752,0.8,synthetic
+H098,Other plug loads,1,100,5.615,1.0,synthetic
+H099,Air conditioner,1,950,4.348,0.7,synthetic
+H099,Refrigerator,1,120,24.0,0.35,synthetic
+H099,Electric fan,4,55,5.358,1.0,synthetic
+H099,Lighting,5,9,3.797,1.0,synthetic
+H099,Television,2,80,3.782,1.0,synthetic
+H099,Rice cooker,1,650,0.527,0.8,synthetic
+H099,Other plug loads,1,100,8.516,1.0,synthetic
+H100,Air conditioner,0,950,5.499,0.7,synthetic
+H100,Refrigerator,1,120,24.0,0.35,synthetic
+H100,Electric fan,2,55,5.091,1.0,synthetic
+H100,Lighting,6,9,5.197,1.0,synthetic
+H100,Television,0,80,4.892,1.0,synthetic
+H100,Rice cooker,1,650,0.598,0.8,synthetic
+H100,Other plug loads,1,100,3.071,1.0,synthetic
+H101,Air conditioner,0,950,5.386,0.7,synthetic
+H101,Refrigerator,1,120,24.0,0.35,synthetic
+H101,Electric fan,4,55,9.705,1.0,synthetic
+H101,Lighting,3,9,4.287,1.0,synthetic
+H101,Television,1,80,3.149,1.0,synthetic
+H101,Rice cooker,1,650,0.903,0.8,synthetic
+H101,Other plug loads,1,100,7.653,1.0,synthetic
+H102,Air conditioner,0,950,6.097,0.7,synthetic
+H102,Refrigerator,1,120,24.0,0.35,synthetic
+H102,Electric fan,2,55,9.815,1.0,synthetic
+H102,Lighting,6,9,3.412,1.0,synthetic
+H102,Television,0,80,2.228,1.0,synthetic
+H102,Rice cooker,1,650,0.567,0.8,synthetic
+H102,Other plug loads,1,100,6.747,1.0,synthetic
+H103,Air conditioner,1,950,7.314,0.7,synthetic
+H103,Refrigerator,1,120,24.0,0.35,synthetic
+H103,Electric fan,2,55,4.413,1.0,synthetic
+H103,Lighting,9,9,6.287,1.0,synthetic
+H103,Television,1,80,3.368,1.0,synthetic
+H103,Rice cooker,1,650,1.025,0.8,synthetic
+H103,Other plug loads,1,100,6.085,1.0,synthetic
+H104,Air conditioner,0,950,6.69,0.7,synthetic
+H104,Refrigerator,1,120,24.0,0.35,synthetic
+H104,Electric fan,1,55,8.358,1.0,synthetic
+H104,Lighting,5,9,4.318,1.0,synthetic
+H104,Television,0,80,3.197,1.0,synthetic
+H104,Rice cooker,1,650,0.681,0.8,synthetic
+H104,Other plug loads,1,100,5.019,1.0,synthetic
+H105,Air conditioner,0,950,5.001,0.7,synthetic
+H105,Refrigerator,1,120,24.0,0.35,synthetic
+H105,Electric fan,2,55,5.447,1.0,synthetic
+H105,Lighting,9,9,5.463,1.0,synthetic
+H105,Television,2,80,2.047,1.0,synthetic
+H105,Rice cooker,1,650,0.637,0.8,synthetic
+H105,Other plug loads,1,100,4.479,1.0,synthetic
+H106,Air conditioner,0,950,7.164,0.7,synthetic
+H106,Refrigerator,1,120,24.0,0.35,synthetic
+H106,Electric fan,3,55,5.612,1.0,synthetic
+H106,Lighting,4,9,6.24,1.0,synthetic
+H106,Television,1,80,2.425,1.0,synthetic
+H106,Rice cooker,1,650,1.164,0.8,synthetic
+H106,Other plug loads,1,100,4.324,1.0,synthetic
+H107,Air conditioner,0,950,4.072,0.7,synthetic
+H107,Refrigerator,1,120,24.0,0.35,synthetic
+H107,Electric fan,1,55,7.334,1.0,synthetic
+H107,Lighting,7,9,4.473,1.0,synthetic
+H107,Television,1,80,4.127,1.0,synthetic
+H107,Rice cooker,1,650,1.016,0.8,synthetic
+H107,Other plug loads,1,100,4.845,1.0,synthetic
+H108,Air conditioner,0,950,6.06,0.7,synthetic
+H108,Refrigerator,0,120,24.0,0.35,synthetic
+H108,Electric fan,2,55,9.681,1.0,synthetic
+H108,Lighting,8,9,6.426,1.0,synthetic
+H108,Television,0,80,5.289,1.0,synthetic
+H108,Rice cooker,1,650,1.074,0.8,synthetic
+H108,Other plug loads,1,100,6.967,1.0,synthetic
+H109,Air conditioner,1,950,7.681,0.7,synthetic
+H109,Refrigerator,1,120,24.0,0.35,synthetic
+H109,Electric fan,5,55,6.926,1.0,synthetic
+H109,Lighting,8,9,5.98,1.0,synthetic
+H109,Television,1,80,2.681,1.0,synthetic
+H109,Rice cooker,1,650,0.654,0.8,synthetic
+H109,Other plug loads,1,100,3.691,1.0,synthetic
+H110,Air conditioner,0,950,4.88,0.7,synthetic
+H110,Refrigerator,1,120,24.0,0.35,synthetic
+H110,Electric fan,1,55,10.199,1.0,synthetic
+H110,Lighting,3,9,5.813,1.0,synthetic
+H110,Television,1,80,2.026,1.0,synthetic
+H110,Rice cooker,1,650,0.685,0.8,synthetic
+H110,Other plug loads,1,100,6.776,1.0,synthetic
+H111,Air conditioner,1,950,7.752,0.7,synthetic
+H111,Refrigerator,2,120,24.0,0.35,synthetic
+H111,Electric fan,1,55,9.097,1.0,synthetic
+H111,Lighting,7,9,5.022,1.0,synthetic
+H111,Television,0,80,3.704,1.0,synthetic
+H111,Rice cooker,1,650,0.756,0.8,synthetic
+H111,Other plug loads,1,100,5.47,1.0,synthetic
+H112,Air conditioner,0,950,8.286,0.7,synthetic
+H112,Refrigerator,0,120,24.0,0.35,synthetic
+H112,Electric fan,3,55,6.353,1.0,synthetic
+H112,Lighting,9,9,3.176,1.0,synthetic
+H112,Television,1,80,4.814,1.0,synthetic
+H112,Rice cooker,1,650,1.119,0.8,synthetic
+H112,Other plug loads,1,100,5.552,1.0,synthetic
+H113,Air conditioner,0,950,4.104,0.7,synthetic
+H113,Refrigerator,1,120,24.0,0.35,synthetic
+H113,Electric fan,1,55,6.789,1.0,synthetic
+H113,Lighting,5,9,3.392,1.0,synthetic
+H113,Television,0,80,3.443,1.0,synthetic
+H113,Rice cooker,1,650,1.07,0.8,synthetic
+H113,Other plug loads,1,100,5.405,1.0,synthetic
+H114,Air conditioner,2,950,7.694,0.7,synthetic
+H114,Refrigerator,1,120,24.0,0.35,synthetic
+H114,Electric fan,1,55,7.908,1.0,synthetic
+H114,Lighting,3,9,3.499,1.0,synthetic
+H114,Television,0,80,3.149,1.0,synthetic
+H114,Rice cooker,1,650,0.892,0.8,synthetic
+H114,Other plug loads,1,100,3.925,1.0,synthetic
+H115,Air conditioner,1,950,6.784,0.7,synthetic
+H115,Refrigerator,1,120,24.0,0.35,synthetic
+H115,Electric fan,5,55,6.507,1.0,synthetic
+H115,Lighting,3,9,6.845,1.0,synthetic
+H115,Television,2,80,5.651,1.0,synthetic
+H115,Rice cooker,1,650,0.512,0.8,synthetic
+H115,Other plug loads,1,100,3.004,1.0,synthetic
+H116,Air conditioner,0,950,7.432,0.7,synthetic
+H116,Refrigerator,1,120,24.0,0.35,synthetic
+H116,Electric fan,1,55,10.831,1.0,synthetic
+H116,Lighting,5,9,3.81,1.0,synthetic
+H116,Television,2,80,4.459,1.0,synthetic
+H116,Rice cooker,1,650,1.07,0.8,synthetic
+H116,Other plug loads,1,100,6.99,1.0,synthetic
+H117,Air conditioner,0,950,5.513,0.7,synthetic
+H117,Refrigerator,1,120,24.0,0.35,synthetic
+H117,Electric fan,3,55,5.592,1.0,synthetic
+H117,Lighting,9,9,3.977,1.0,synthetic
+H117,Television,2,80,3.519,1.0,synthetic
+H117,Rice cooker,1,650,1.13,0.8,synthetic
+H117,Other plug loads,1,100,6.288,1.0,synthetic
+H118,Air conditioner,1,950,3.832,0.7,synthetic
+H118,Refrigerator,1,120,24.0,0.35,synthetic
+H118,Electric fan,1,55,9.11,1.0,synthetic
+H118,Lighting,7,9,6.749,1.0,synthetic
+H118,Television,0,80,2.104,1.0,synthetic
+H118,Rice cooker,1,650,0.556,0.8,synthetic
+H118,Other plug loads,1,100,3.244,1.0,synthetic
+H119,Air conditioner,0,950,4.292,0.7,synthetic
+H119,Refrigerator,1,120,24.0,0.35,synthetic
+H119,Electric fan,2,55,4.216,1.0,synthetic
+H119,Lighting,3,9,5.781,1.0,synthetic
+H119,Television,0,80,5.064,1.0,synthetic
+H119,Rice cooker,1,650,0.883,0.8,synthetic
+H119,Other plug loads,1,100,6.854,1.0,synthetic
+H120,Air conditioner,0,950,8.581,0.7,synthetic
+H120,Refrigerator,1,120,24.0,0.35,synthetic
+H120,Electric fan,1,55,5.514,1.0,synthetic
+H120,Lighting,3,9,5.793,1.0,synthetic
+H120,Television,0,80,2.682,1.0,synthetic
+H120,Rice cooker,1,650,0.628,0.8,synthetic
+H120,Other plug loads,1,100,3.997,1.0,synthetic
+H121,Air conditioner,1,950,4.536,0.7,synthetic
+H121,Refrigerator,1,120,24.0,0.35,synthetic
+H121,Electric fan,3,55,4.254,1.0,synthetic
+H121,Lighting,6,9,6.653,1.0,synthetic
+H121,Television,1,80,2.205,1.0,synthetic
+H121,Rice cooker,1,650,1.052,0.8,synthetic
+H121,Other plug loads,1,100,8.531,1.0,synthetic
+H122,Air conditioner,1,950,6.188,0.7,synthetic
+H122,Refrigerator,1,120,24.0,0.35,synthetic
+H122,Electric fan,1,55,8.54,1.0,synthetic
+H122,Lighting,9,9,3.977,1.0,synthetic
+H122,Television,2,80,2.526,1.0,synthetic
+H122,Rice cooker,1,650,0.56,0.8,synthetic
+H122,Other plug loads,1,100,5.461,1.0,synthetic
+H123,Air conditioner,1,950,5.554,0.7,synthetic
+H123,Refrigerator,2,120,24.0,0.35,synthetic
+H123,Electric fan,1,55,5.932,1.0,synthetic
+H123,Lighting,4,9,4.909,1.0,synthetic
+H123,Television,1,80,3.5,1.0,synthetic
+H123,Rice cooker,1,650,1.011,0.8,synthetic
+H123,Other plug loads,1,100,5.525,1.0,synthetic
+H124,Air conditioner,0,950,6.2,0.7,synthetic
+H124,Refrigerator,1,120,24.0,0.35,synthetic
+H124,Electric fan,4,55,10.763,1.0,synthetic
+H124,Lighting,10,9,3.217,1.0,synthetic
+H124,Television,0,80,5.425,1.0,synthetic
+H124,Rice cooker,1,650,0.705,0.8,synthetic
+H124,Other plug loads,1,100,5.562,1.0,synthetic
+H125,Air conditioner,0,950,6.403,0.7,synthetic
+H125,Refrigerator,1,120,24.0,0.35,synthetic
+H125,Electric fan,2,55,4.304,1.0,synthetic
+H125,Lighting,4,9,6.043,1.0,synthetic
+H125,Television,1,80,2.11,1.0,synthetic
+H125,Rice cooker,1,650,0.573,0.8,synthetic
+H125,Other plug loads,1,100,5.524,1.0,synthetic
+H126,Air conditioner,0,950,3.645,0.7,synthetic
+H126,Refrigerator,1,120,24.0,0.35,synthetic
+H126,Electric fan,2,55,4.334,1.0,synthetic
+H126,Lighting,4,9,3.857,1.0,synthetic
+H126,Television,0,80,3.125,1.0,synthetic
+H126,Rice cooker,1,650,0.893,0.8,synthetic
+H126,Other plug loads,1,100,8.824,1.0,synthetic
+H127,Air conditioner,1,950,4.759,0.7,synthetic
+H127,Refrigerator,1,120,24.0,0.35,synthetic
+H127,Electric fan,4,55,8.37,1.0,synthetic
+H127,Lighting,3,9,3.137,1.0,synthetic
+H127,Television,1,80,3.083,1.0,synthetic
+H127,Rice cooker,1,650,1.152,0.8,synthetic
+H127,Other plug loads,1,100,6.587,1.0,synthetic
+H128,Air conditioner,1,950,4.596,0.7,synthetic
+H128,Refrigerator,1,120,24.0,0.35,synthetic
+H128,Electric fan,2,55,7.852,1.0,synthetic
+H128,Lighting,8,9,3.511,1.0,synthetic
+H128,Television,2,80,3.037,1.0,synthetic
+H128,Rice cooker,1,650,0.777,0.8,synthetic
+H128,Other plug loads,1,100,6.391,1.0,synthetic
+H129,Air conditioner,0,950,4.303,0.7,synthetic
+H129,Refrigerator,0,120,24.0,0.35,synthetic
+H129,Electric fan,4,55,10.38,1.0,synthetic
+H129,Lighting,9,9,5.556,1.0,synthetic
+H129,Television,1,80,2.33,1.0,synthetic
+H129,Rice cooker,1,650,0.545,0.8,synthetic
+H129,Other plug loads,1,100,6.299,1.0,synthetic
+H130,Air conditioner,1,950,7.101,0.7,synthetic
+H130,Refrigerator,1,120,24.0,0.35,synthetic
+H130,Electric fan,2,55,7.381,1.0,synthetic
+H130,Lighting,10,9,5.307,1.0,synthetic
+H130,Television,2,80,2.411,1.0,synthetic
+H130,Rice cooker,1,650,1.082,0.8,synthetic
+H130,Other plug loads,1,100,5.39,1.0,synthetic
+H131,Air conditioner,1,950,6.557,0.7,synthetic
+H131,Refrigerator,1,120,24.0,0.35,synthetic
+H131,Electric fan,4,55,10.334,1.0,synthetic
+H131,Lighting,10,9,5.649,1.0,synthetic
+H131,Television,0,80,3.929,1.0,synthetic
+H131,Rice cooker,1,650,1.021,0.8,synthetic
+H131,Other plug loads,1,100,7.331,1.0,synthetic
+H132,Air conditioner,2,950,6.983,0.7,synthetic
+H132,Refrigerator,1,120,24.0,0.35,synthetic
+H132,Electric fan,1,55,9.922,1.0,synthetic
+H132,Lighting,7,9,6.133,1.0,synthetic
+H132,Television,2,80,5.314,1.0,synthetic
+H132,Rice cooker,1,650,1.141,0.8,synthetic
+H132,Other plug loads,1,100,7.67,1.0,synthetic
+H133,Air conditioner,1,950,3.514,0.7,synthetic
+H133,Refrigerator,1,120,24.0,0.35,synthetic
+H133,Electric fan,1,55,6.275,1.0,synthetic
+H133,Lighting,8,9,3.682,1.0,synthetic
+H133,Television,1,80,5.889,1.0,synthetic
+H133,Rice cooker,1,650,0.852,0.8,synthetic
+H133,Other plug loads,1,100,7.892,1.0,synthetic
+H134,Air conditioner,1,950,4.687,0.7,synthetic
+H134,Refrigerator,1,120,24.0,0.35,synthetic
+H134,Electric fan,5,55,6.209,1.0,synthetic
+H134,Lighting,4,9,3.694,1.0,synthetic
+H134,Television,2,80,2.664,1.0,synthetic
+H134,Rice cooker,1,650,0.51,0.8,synthetic
+H134,Other plug loads,1,100,7.728,1.0,synthetic
+H135,Air conditioner,0,950,4.687,0.7,synthetic
+H135,Refrigerator,1,120,24.0,0.35,synthetic
+H135,Electric fan,3,55,9.142,1.0,synthetic
+H135,Lighting,4,9,4.142,1.0,synthetic
+H135,Television,2,80,4.414,1.0,synthetic
+H135,Rice cooker,1,650,0.507,0.8,synthetic
+H135,Other plug loads,1,100,6.013,1.0,synthetic
+H136,Air conditioner,1,950,6.015,0.7,synthetic
+H136,Refrigerator,0,120,24.0,0.35,synthetic
+H136,Electric fan,2,55,8.605,1.0,synthetic
+H136,Lighting,7,9,3.716,1.0,synthetic
+H136,Television,0,80,3.869,1.0,synthetic
+H136,Rice cooker,1,650,0.961,0.8,synthetic
+H136,Other plug loads,1,100,6.315,1.0,synthetic
+H137,Air conditioner,0,950,7.19,0.7,synthetic
+H137,Refrigerator,1,120,24.0,0.35,synthetic
+H137,Electric fan,2,55,7.566,1.0,synthetic
+H137,Lighting,6,9,4.988,1.0,synthetic
+H137,Television,1,80,4.227,1.0,synthetic
+H137,Rice cooker,1,650,0.701,0.8,synthetic
+H137,Other plug loads,1,100,6.181,1.0,synthetic
+H138,Air conditioner,1,950,3.487,0.7,synthetic
+H138,Refrigerator,1,120,24.0,0.35,synthetic
+H138,Electric fan,1,55,7.155,1.0,synthetic
+H138,Lighting,9,9,3.794,1.0,synthetic
+H138,Television,1,80,3.907,1.0,synthetic
+H138,Rice cooker,1,650,0.79,0.8,synthetic
+H138,Other plug loads,1,100,6.238,1.0,synthetic
+H139,Air conditioner,0,950,6.203,0.7,synthetic
+H139,Refrigerator,1,120,24.0,0.35,synthetic
+H139,Electric fan,3,55,8.547,1.0,synthetic
+H139,Lighting,8,9,4.444,1.0,synthetic
+H139,Television,1,80,4.21,1.0,synthetic
+H139,Rice cooker,1,650,0.939,0.8,synthetic
+H139,Other plug loads,1,100,4.555,1.0,synthetic
+H140,Air conditioner,0,950,6.507,0.7,synthetic
+H140,Refrigerator,1,120,24.0,0.35,synthetic
+H140,Electric fan,3,55,9.861,1.0,synthetic
+H140,Lighting,9,9,5.098,1.0,synthetic
+H140,Television,0,80,3.259,1.0,synthetic
+H140,Rice cooker,1,650,0.827,0.8,synthetic
+H140,Other plug loads,1,100,7.709,1.0,synthetic
+H141,Air conditioner,0,950,5.261,0.7,synthetic
+H141,Refrigerator,1,120,24.0,0.35,synthetic
+H141,Electric fan,2,55,4.67,1.0,synthetic
+H141,Lighting,5,9,3.234,1.0,synthetic
+H141,Television,2,80,4.474,1.0,synthetic
+H141,Rice cooker,1,650,0.699,0.8,synthetic
+H141,Other plug loads,1,100,5.501,1.0,synthetic
+H142,Air conditioner,1,950,8.276,0.7,synthetic
+H142,Refrigerator,1,120,24.0,0.35,synthetic
+H142,Electric fan,2,55,6.23,1.0,synthetic
+H142,Lighting,9,9,4.825,1.0,synthetic
+H142,Television,1,80,4.472,1.0,synthetic
+H142,Rice cooker,1,650,0.952,0.8,synthetic
+H142,Other plug loads,1,100,8.606,1.0,synthetic
+H143,Air conditioner,1,950,8.85,0.7,synthetic
+H143,Refrigerator,1,120,24.0,0.35,synthetic
+H143,Electric fan,1,55,7.974,1.0,synthetic
+H143,Lighting,6,9,4.223,1.0,synthetic
+H143,Television,2,80,5.284,1.0,synthetic
+H143,Rice cooker,1,650,0.818,0.8,synthetic
+H143,Other plug loads,1,100,3.834,1.0,synthetic
+H144,Air conditioner,1,950,3.267,0.7,synthetic
+H144,Refrigerator,1,120,24.0,0.35,synthetic
+H144,Electric fan,2,55,10.551,1.0,synthetic
+H144,Lighting,9,9,4.861,1.0,synthetic
+H144,Television,0,80,3.377,1.0,synthetic
+H144,Rice cooker,1,650,0.786,0.8,synthetic
+H144,Other plug loads,1,100,8.711,1.0,synthetic
+H145,Air conditioner,0,950,8.314,0.7,synthetic
+H145,Refrigerator,2,120,24.0,0.35,synthetic
+H145,Electric fan,2,55,8.617,1.0,synthetic
+H145,Lighting,6,9,3.386,1.0,synthetic
+H145,Television,2,80,5.237,1.0,synthetic
+H145,Rice cooker,1,650,0.931,0.8,synthetic
+H145,Other plug loads,1,100,6.413,1.0,synthetic
+H146,Air conditioner,0,950,8.27,0.7,synthetic
+H146,Refrigerator,1,120,24.0,0.35,synthetic
+H146,Electric fan,2,55,10.884,1.0,synthetic
+H146,Lighting,7,9,3.54,1.0,synthetic
+H146,Television,1,80,4.093,1.0,synthetic
+H146,Rice cooker,1,650,0.538,0.8,synthetic
+H146,Other plug loads,1,100,8.199,1.0,synthetic
+H147,Air conditioner,2,950,3.081,0.7,synthetic
+H147,Refrigerator,2,120,24.0,0.35,synthetic
+H147,Electric fan,2,55,5.47,1.0,synthetic
+H147,Lighting,3,9,6.849,1.0,synthetic
+H147,Television,1,80,5.534,1.0,synthetic
+H147,Rice cooker,1,650,0.686,0.8,synthetic
+H147,Other plug loads,1,100,5.035,1.0,synthetic
+H148,Air conditioner,0,950,7.842,0.7,synthetic
+H148,Refrigerator,1,120,24.0,0.35,synthetic
+H148,Electric fan,3,55,9.381,1.0,synthetic
+H148,Lighting,4,9,6.991,1.0,synthetic
+H148,Television,0,80,3.095,1.0,synthetic
+H148,Rice cooker,1,650,0.858,0.8,synthetic
+H148,Other plug loads,1,100,3.275,1.0,synthetic
+H149,Air conditioner,1,950,3.071,0.7,synthetic
+H149,Refrigerator,1,120,24.0,0.35,synthetic
+H149,Electric fan,5,55,4.714,1.0,synthetic
+H149,Lighting,5,9,3.745,1.0,synthetic
+H149,Television,0,80,5.752,1.0,synthetic
+H149,Rice cooker,1,650,0.926,0.8,synthetic
+H149,Other plug loads,1,100,8.006,1.0,synthetic
+H150,Air conditioner,0,950,7.617,0.7,synthetic
+H150,Refrigerator,1,120,24.0,0.35,synthetic
+H150,Electric fan,4,55,5.435,1.0,synthetic
+H150,Lighting,3,9,5.227,1.0,synthetic
+H150,Television,2,80,5.361,1.0,synthetic
+H150,Rice cooker,1,650,0.524,0.8,synthetic
+H150,Other plug loads,1,100,7.766,1.0,synthetic
+H151,Air conditioner,1,950,5.379,0.7,synthetic
+H151,Refrigerator,1,120,24.0,0.35,synthetic
+H151,Electric fan,5,55,7.79,1.0,synthetic
+H151,Lighting,3,9,6.706,1.0,synthetic
+H151,Television,1,80,4.666,1.0,synthetic
+H151,Rice cooker,1,650,1.088,0.8,synthetic
+H151,Other plug loads,1,100,6.592,1.0,synthetic
+H152,Air conditioner,0,950,7.331,0.7,synthetic
+H152,Refrigerator,1,120,24.0,0.35,synthetic
+H152,Electric fan,2,55,10.094,1.0,synthetic
+H152,Lighting,9,9,5.113,1.0,synthetic
+H152,Television,0,80,4.67,1.0,synthetic
+H152,Rice cooker,1,650,0.865,0.8,synthetic
+H152,Other plug loads,1,100,7.895,1.0,synthetic
+H153,Air conditioner,0,950,3.523,0.7,synthetic
+H153,Refrigerator,1,120,24.0,0.35,synthetic
+H153,Electric fan,5,55,8.754,1.0,synthetic
+H153,Lighting,7,9,4.285,1.0,synthetic
+H153,Television,0,80,2.844,1.0,synthetic
+H153,Rice cooker,1,650,0.977,0.8,synthetic
+H153,Other plug loads,1,100,3.457,1.0,synthetic
+H154,Air conditioner,0,950,5.474,0.7,synthetic
+H154,Refrigerator,1,120,24.0,0.35,synthetic
+H154,Electric fan,4,55,8.633,1.0,synthetic
+H154,Lighting,10,9,3.008,1.0,synthetic
+H154,Television,1,80,4.907,1.0,synthetic
+H154,Rice cooker,1,650,0.782,0.8,synthetic
+H154,Other plug loads,1,100,7.213,1.0,synthetic
+H155,Air conditioner,0,950,3.336,0.7,synthetic
+H155,Refrigerator,1,120,24.0,0.35,synthetic
+H155,Electric fan,2,55,9.405,1.0,synthetic
+H155,Lighting,4,9,3.005,1.0,synthetic
+H155,Television,1,80,2.326,1.0,synthetic
+H155,Rice cooker,1,650,1.122,0.8,synthetic
+H155,Other plug loads,1,100,4.139,1.0,synthetic
+H156,Air conditioner,0,950,4.088,0.7,synthetic
+H156,Refrigerator,0,120,24.0,0.35,synthetic
+H156,Electric fan,1,55,4.997,1.0,synthetic
+H156,Lighting,3,9,4.251,1.0,synthetic
+H156,Television,2,80,4.667,1.0,synthetic
+H156,Rice cooker,1,650,0.696,0.8,synthetic
+H156,Other plug loads,1,100,4.443,1.0,synthetic
+H157,Air conditioner,1,950,5.864,0.7,synthetic
+H157,Refrigerator,1,120,24.0,0.35,synthetic
+H157,Electric fan,2,55,6.915,1.0,synthetic
+H157,Lighting,10,9,6.55,1.0,synthetic
+H157,Television,0,80,4.236,1.0,synthetic
+H157,Rice cooker,1,650,0.938,0.8,synthetic
+H157,Other plug loads,1,100,4.835,1.0,synthetic
+H158,Air conditioner,0,950,6.447,0.7,synthetic
+H158,Refrigerator,1,120,24.0,0.35,synthetic
+H158,Electric fan,1,55,7.011,1.0,synthetic
+H158,Lighting,9,9,4.25,1.0,synthetic
+H158,Television,0,80,2.978,1.0,synthetic
+H158,Rice cooker,1,650,0.931,0.8,synthetic
+H158,Other plug loads,1,100,5.235,1.0,synthetic
+H159,Air conditioner,1,950,3.201,0.7,synthetic
+H159,Refrigerator,1,120,24.0,0.35,synthetic
+H159,Electric fan,4,55,9.849,1.0,synthetic
+H159,Lighting,8,9,5.742,1.0,synthetic
+H159,Television,2,80,2.49,1.0,synthetic
+H159,Rice cooker,1,650,0.594,0.8,synthetic
+H159,Other plug loads,1,100,7.362,1.0,synthetic
+H160,Air conditioner,0,950,3.425,0.7,synthetic
+H160,Refrigerator,1,120,24.0,0.35,synthetic
+H160,Electric fan,3,55,5.213,1.0,synthetic
+H160,Lighting,6,9,4.149,1.0,synthetic
+H160,Television,0,80,3.548,1.0,synthetic
+H160,Rice cooker,1,650,0.991,0.8,synthetic
+H160,Other plug loads,1,100,5.757,1.0,synthetic
+H161,Air conditioner,1,950,4.054,0.7,synthetic
+H161,Refrigerator,1,120,24.0,0.35,synthetic
+H161,Electric fan,2,55,7.504,1.0,synthetic
+H161,Lighting,3,9,6.427,1.0,synthetic
+H161,Television,1,80,2.467,1.0,synthetic
+H161,Rice cooker,1,650,1.001,0.8,synthetic
+H161,Other plug loads,1,100,5.603,1.0,synthetic
+H162,Air conditioner,0,950,6.08,0.7,synthetic
+H162,Refrigerator,1,120,24.0,0.35,synthetic
+H162,Electric fan,1,55,7.88,1.0,synthetic
+H162,Lighting,4,9,4.604,1.0,synthetic
+H162,Television,2,80,3.812,1.0,synthetic
+H162,Rice cooker,1,650,1.189,0.8,synthetic
+H162,Other plug loads,1,100,7.373,1.0,synthetic
+H163,Air conditioner,2,950,5.756,0.7,synthetic
+H163,Refrigerator,1,120,24.0,0.35,synthetic
+H163,Electric fan,2,55,5.997,1.0,synthetic
+H163,Lighting,5,9,3.523,1.0,synthetic
+H163,Television,2,80,2.251,1.0,synthetic
+H163,Rice cooker,1,650,0.666,0.8,synthetic
+H163,Other plug loads,1,100,7.854,1.0,synthetic
+H164,Air conditioner,0,950,3.22,0.7,synthetic
+H164,Refrigerator,1,120,24.0,0.35,synthetic
+H164,Electric fan,3,55,6.242,1.0,synthetic
+H164,Lighting,10,9,5.141,1.0,synthetic
+H164,Television,2,80,3.954,1.0,synthetic
+H164,Rice cooker,1,650,1.127,0.8,synthetic
+H164,Other plug loads,1,100,3.455,1.0,synthetic
+H165,Air conditioner,0,950,7.215,0.7,synthetic
+H165,Refrigerator,1,120,24.0,0.35,synthetic
+H165,Electric fan,3,55,8.42,1.0,synthetic
+H165,Lighting,5,9,3.372,1.0,synthetic
+H165,Television,1,80,4.152,1.0,synthetic
+H165,Rice cooker,1,650,0.805,0.8,synthetic
+H165,Other plug loads,1,100,3.409,1.0,synthetic
+H166,Air conditioner,0,950,4.417,0.7,synthetic
+H166,Refrigerator,1,120,24.0,0.35,synthetic
+H166,Electric fan,3,55,6.712,1.0,synthetic
+H166,Lighting,9,9,5.1,1.0,synthetic
+H166,Television,2,80,5.197,1.0,synthetic
+H166,Rice cooker,1,650,0.529,0.8,synthetic
+H166,Other plug loads,1,100,3.371,1.0,synthetic
+H167,Air conditioner,0,950,8.436,0.7,synthetic
+H167,Refrigerator,1,120,24.0,0.35,synthetic
+H167,Electric fan,1,55,6.418,1.0,synthetic
+H167,Lighting,3,9,3.962,1.0,synthetic
+H167,Television,1,80,5.173,1.0,synthetic
+H167,Rice cooker,1,650,0.802,0.8,synthetic
+H167,Other plug loads,1,100,8.474,1.0,synthetic
+H168,Air conditioner,0,950,4.979,0.7,synthetic
+H168,Refrigerator,1,120,24.0,0.35,synthetic
+H168,Electric fan,2,55,8.29,1.0,synthetic
+H168,Lighting,5,9,6.288,1.0,synthetic
+H168,Television,0,80,5.09,1.0,synthetic
+H168,Rice cooker,1,650,0.63,0.8,synthetic
+H168,Other plug loads,1,100,6.69,1.0,synthetic
+H169,Air conditioner,1,950,4.599,0.7,synthetic
+H169,Refrigerator,1,120,24.0,0.35,synthetic
+H169,Electric fan,2,55,8.11,1.0,synthetic
+H169,Lighting,7,9,4.298,1.0,synthetic
+H169,Television,0,80,4.89,1.0,synthetic
+H169,Rice cooker,1,650,0.501,0.8,synthetic
+H169,Other plug loads,1,100,4.086,1.0,synthetic
+H170,Air conditioner,0,950,5.012,0.7,synthetic
+H170,Refrigerator,1,120,24.0,0.35,synthetic
+H170,Electric fan,2,55,8.991,1.0,synthetic
+H170,Lighting,3,9,3.597,1.0,synthetic
+H170,Television,2,80,2.297,1.0,synthetic
+H170,Rice cooker,1,650,0.876,0.8,synthetic
+H170,Other plug loads,1,100,5.704,1.0,synthetic
+H171,Air conditioner,0,950,3.454,0.7,synthetic
+H171,Refrigerator,1,120,24.0,0.35,synthetic
+H171,Electric fan,3,55,7.337,1.0,synthetic
+H171,Lighting,9,9,4.735,1.0,synthetic
+H171,Television,0,80,5.022,1.0,synthetic
+H171,Rice cooker,1,650,0.732,0.8,synthetic
+H171,Other plug loads,1,100,6.492,1.0,synthetic
+H172,Air conditioner,0,950,6.77,0.7,synthetic
+H172,Refrigerator,1,120,24.0,0.35,synthetic
+H172,Electric fan,3,55,8.856,1.0,synthetic
+H172,Lighting,6,9,5.191,1.0,synthetic
+H172,Television,1,80,3.197,1.0,synthetic
+H172,Rice cooker,1,650,0.539,0.8,synthetic
+H172,Other plug loads,1,100,3.73,1.0,synthetic
+H173,Air conditioner,0,950,6.737,0.7,synthetic
+H173,Refrigerator,1,120,24.0,0.35,synthetic
+H173,Electric fan,3,55,9.409,1.0,synthetic
+H173,Lighting,9,9,5.92,1.0,synthetic
+H173,Television,0,80,2.655,1.0,synthetic
+H173,Rice cooker,1,650,1.102,0.8,synthetic
+H173,Other plug loads,1,100,3.777,1.0,synthetic
+H174,Air conditioner,0,950,3.869,0.7,synthetic
+H174,Refrigerator,1,120,24.0,0.35,synthetic
+H174,Electric fan,5,55,6.827,1.0,synthetic
+H174,Lighting,6,9,5.254,1.0,synthetic
+H174,Television,1,80,3.768,1.0,synthetic
+H174,Rice cooker,1,650,0.715,0.8,synthetic
+H174,Other plug loads,1,100,8.057,1.0,synthetic
+H175,Air conditioner,1,950,3.554,0.7,synthetic
+H175,Refrigerator,2,120,24.0,0.35,synthetic
+H175,Electric fan,2,55,5.705,1.0,synthetic
+H175,Lighting,5,9,6.846,1.0,synthetic
+H175,Television,2,80,2.369,1.0,synthetic
+H175,Rice cooker,1,650,0.925,0.8,synthetic
+H175,Other plug loads,1,100,7.557,1.0,synthetic
+H176,Air conditioner,0,950,7.131,0.7,synthetic
+H176,Refrigerator,1,120,24.0,0.35,synthetic
+H176,Electric fan,2,55,9.278,1.0,synthetic
+H176,Lighting,4,9,6.753,1.0,synthetic
+H176,Television,0,80,5.704,1.0,synthetic
+H176,Rice cooker,1,650,1.169,0.8,synthetic
+H176,Other plug loads,1,100,3.433,1.0,synthetic
+H177,Air conditioner,0,950,8.077,0.7,synthetic
+H177,Refrigerator,0,120,24.0,0.35,synthetic
+H177,Electric fan,2,55,9.162,1.0,synthetic
+H177,Lighting,9,9,5.879,1.0,synthetic
+H177,Television,0,80,4.009,1.0,synthetic
+H177,Rice cooker,1,650,0.519,0.8,synthetic
+H177,Other plug loads,1,100,4.888,1.0,synthetic
+H178,Air conditioner,0,950,8.022,0.7,synthetic
+H178,Refrigerator,1,120,24.0,0.35,synthetic
+H178,Electric fan,5,55,6.56,1.0,synthetic
+H178,Lighting,8,9,6.619,1.0,synthetic
+H178,Television,1,80,2.839,1.0,synthetic
+H178,Rice cooker,1,650,0.952,0.8,synthetic
+H178,Other plug loads,1,100,7.441,1.0,synthetic
+H179,Air conditioner,0,950,5.676,0.7,synthetic
+H179,Refrigerator,1,120,24.0,0.35,synthetic
+H179,Electric fan,4,55,10.001,1.0,synthetic
+H179,Lighting,3,9,6.491,1.0,synthetic
+H179,Television,0,80,5.976,1.0,synthetic
+H179,Rice cooker,1,650,0.986,0.8,synthetic
+H179,Other plug loads,1,100,4.383,1.0,synthetic
+H180,Air conditioner,0,950,7.334,0.7,synthetic
+H180,Refrigerator,1,120,24.0,0.35,synthetic
+H180,Electric fan,3,55,8.217,1.0,synthetic
+H180,Lighting,3,9,6.245,1.0,synthetic
+H180,Television,1,80,3.898,1.0,synthetic
+H180,Rice cooker,1,650,0.975,0.8,synthetic
+H180,Other plug loads,1,100,5.826,1.0,synthetic
+H181,Air conditioner,1,950,7.659,0.7,synthetic
+H181,Refrigerator,1,120,24.0,0.35,synthetic
+H181,Electric fan,1,55,4.783,1.0,synthetic
+H181,Lighting,3,9,6.435,1.0,synthetic
+H181,Television,1,80,4.717,1.0,synthetic
+H181,Rice cooker,1,650,0.863,0.8,synthetic
+H181,Other plug loads,1,100,5.994,1.0,synthetic
+H182,Air conditioner,0,950,5.977,0.7,synthetic
+H182,Refrigerator,1,120,24.0,0.35,synthetic
+H182,Electric fan,3,55,5.621,1.0,synthetic
+H182,Lighting,7,9,6.697,1.0,synthetic
+H182,Television,1,80,5.683,1.0,synthetic
+H182,Rice cooker,1,650,0.529,0.8,synthetic
+H182,Other plug loads,1,100,4.852,1.0,synthetic
+H183,Air conditioner,1,950,6.031,0.7,synthetic
+H183,Refrigerator,1,120,24.0,0.35,synthetic
+H183,Electric fan,1,55,9.519,1.0,synthetic
+H183,Lighting,4,9,5.425,1.0,synthetic
+H183,Television,1,80,2.793,1.0,synthetic
+H183,Rice cooker,1,650,1.027,0.8,synthetic
+H183,Other plug loads,1,100,8.023,1.0,synthetic
+H184,Air conditioner,0,950,3.767,0.7,synthetic
+H184,Refrigerator,1,120,24.0,0.35,synthetic
+H184,Electric fan,2,55,10.899,1.0,synthetic
+H184,Lighting,3,9,5.527,1.0,synthetic
+H184,Television,1,80,3.242,1.0,synthetic
+H184,Rice cooker,1,650,0.884,0.8,synthetic
+H184,Other plug loads,1,100,8.532,1.0,synthetic
+H185,Air conditioner,0,950,7.136,0.7,synthetic
+H185,Refrigerator,1,120,24.0,0.35,synthetic
+H185,Electric fan,1,55,9.814,1.0,synthetic
+H185,Lighting,8,9,4.781,1.0,synthetic
+H185,Television,2,80,3.392,1.0,synthetic
+H185,Rice cooker,1,650,0.529,0.8,synthetic
+H185,Other plug loads,1,100,8.087,1.0,synthetic
+H186,Air conditioner,0,950,5.502,0.7,synthetic
+H186,Refrigerator,1,120,24.0,0.35,synthetic
+H186,Electric fan,5,55,4.086,1.0,synthetic
+H186,Lighting,8,9,6.009,1.0,synthetic
+H186,Television,0,80,2.326,1.0,synthetic
+H186,Rice cooker,1,650,0.609,0.8,synthetic
+H186,Other plug loads,1,100,6.223,1.0,synthetic
+H187,Air conditioner,0,950,8.273,0.7,synthetic
+H187,Refrigerator,1,120,24.0,0.35,synthetic
+H187,Electric fan,2,55,9.636,1.0,synthetic
+H187,Lighting,7,9,3.104,1.0,synthetic
+H187,Television,1,80,5.475,1.0,synthetic
+H187,Rice cooker,1,650,0.96,0.8,synthetic
+H187,Other plug loads,1,100,6.952,1.0,synthetic
+H188,Air conditioner,0,950,4.827,0.7,synthetic
+H188,Refrigerator,1,120,24.0,0.35,synthetic
+H188,Electric fan,2,55,5.612,1.0,synthetic
+H188,Lighting,4,9,4.679,1.0,synthetic
+H188,Television,1,80,2.155,1.0,synthetic
+H188,Rice cooker,1,650,0.541,0.8,synthetic
+H188,Other plug loads,1,100,5.994,1.0,synthetic
+H189,Air conditioner,1,950,4.17,0.7,synthetic
+H189,Refrigerator,1,120,24.0,0.35,synthetic
+H189,Electric fan,2,55,10.646,1.0,synthetic
+H189,Lighting,8,9,5.085,1.0,synthetic
+H189,Television,0,80,5.988,1.0,synthetic
+H189,Rice cooker,1,650,0.604,0.8,synthetic
+H189,Other plug loads,1,100,3.176,1.0,synthetic
+H190,Air conditioner,0,950,6.43,0.7,synthetic
+H190,Refrigerator,1,120,24.0,0.35,synthetic
+H190,Electric fan,2,55,7.884,1.0,synthetic
+H190,Lighting,9,9,6.087,1.0,synthetic
+H190,Television,1,80,3.225,1.0,synthetic
+H190,Rice cooker,1,650,1.167,0.8,synthetic
+H190,Other plug loads,1,100,3.358,1.0,synthetic
+H191,Air conditioner,0,950,7.639,0.7,synthetic
+H191,Refrigerator,0,120,24.0,0.35,synthetic
+H191,Electric fan,4,55,9.494,1.0,synthetic
+H191,Lighting,5,9,5.837,1.0,synthetic
+H191,Television,1,80,5.383,1.0,synthetic
+H191,Rice cooker,1,650,0.698,0.8,synthetic
+H191,Other plug loads,1,100,3.279,1.0,synthetic
+H192,Air conditioner,0,950,6.89,0.7,synthetic
+H192,Refrigerator,1,120,24.0,0.35,synthetic
+H192,Electric fan,2,55,9.341,1.0,synthetic
+H192,Lighting,7,9,4.786,1.0,synthetic
+H192,Television,2,80,3.306,1.0,synthetic
+H192,Rice cooker,1,650,0.873,0.8,synthetic
+H192,Other plug loads,1,100,8.139,1.0,synthetic
+H193,Air conditioner,1,950,7.514,0.7,synthetic
+H193,Refrigerator,1,120,24.0,0.35,synthetic
+H193,Electric fan,3,55,5.806,1.0,synthetic
+H193,Lighting,8,9,3.773,1.0,synthetic
+H193,Television,0,80,2.105,1.0,synthetic
+H193,Rice cooker,1,650,1.166,0.8,synthetic
+H193,Other plug loads,1,100,6.079,1.0,synthetic
+H194,Air conditioner,0,950,7.398,0.7,synthetic
+H194,Refrigerator,1,120,24.0,0.35,synthetic
+H194,Electric fan,1,55,5.095,1.0,synthetic
+H194,Lighting,4,9,4.747,1.0,synthetic
+H194,Television,2,80,4.821,1.0,synthetic
+H194,Rice cooker,1,650,0.699,0.8,synthetic
+H194,Other plug loads,1,100,7.109,1.0,synthetic
+H195,Air conditioner,0,950,3.179,0.7,synthetic
+H195,Refrigerator,1,120,24.0,0.35,synthetic
+H195,Electric fan,2,55,5.04,1.0,synthetic
+H195,Lighting,7,9,5.61,1.0,synthetic
+H195,Television,2,80,5.252,1.0,synthetic
+H195,Rice cooker,1,650,1.139,0.8,synthetic
+H195,Other plug loads,1,100,4.236,1.0,synthetic
+H196,Air conditioner,0,950,3.454,0.7,synthetic
+H196,Refrigerator,1,120,24.0,0.35,synthetic
+H196,Electric fan,2,55,6.974,1.0,synthetic
+H196,Lighting,4,9,5.086,1.0,synthetic
+H196,Television,2,80,2.517,1.0,synthetic
+H196,Rice cooker,1,650,0.851,0.8,synthetic
+H196,Other plug loads,1,100,3.625,1.0,synthetic
+H197,Air conditioner,1,950,5.393,0.7,synthetic
+H197,Refrigerator,1,120,24.0,0.35,synthetic
+H197,Electric fan,2,55,8.035,1.0,synthetic
+H197,Lighting,9,9,4.144,1.0,synthetic
+H197,Television,1,80,2.619,1.0,synthetic
+H197,Rice cooker,1,650,0.658,0.8,synthetic
+H197,Other plug loads,1,100,7.311,1.0,synthetic
+H198,Air conditioner,0,950,7.327,0.7,synthetic
+H198,Refrigerator,1,120,24.0,0.35,synthetic
+H198,Electric fan,3,55,8.937,1.0,synthetic
+H198,Lighting,3,9,3.08,1.0,synthetic
+H198,Television,1,80,3.018,1.0,synthetic
+H198,Rice cooker,1,650,1.192,0.8,synthetic
+H198,Other plug loads,1,100,6.278,1.0,synthetic
+H199,Air conditioner,0,950,8.13,0.7,synthetic
+H199,Refrigerator,0,120,24.0,0.35,synthetic
+H199,Electric fan,4,55,6.943,1.0,synthetic
+H199,Lighting,8,9,5.121,1.0,synthetic
+H199,Television,0,80,2.287,1.0,synthetic
+H199,Rice cooker,1,650,0.771,0.8,synthetic
+H199,Other plug loads,1,100,7.209,1.0,synthetic
+H200,Air conditioner,2,950,4.422,0.7,synthetic
+H200,Refrigerator,1,120,24.0,0.35,synthetic
+H200,Electric fan,2,55,5.761,1.0,synthetic
+H200,Lighting,3,9,4.415,1.0,synthetic
+H200,Television,2,80,2.462,1.0,synthetic
+H200,Rice cooker,1,650,0.819,0.8,synthetic
+H200,Other plug loads,1,100,4.014,1.0,synthetic
+H201,Air conditioner,1,950,4.118,0.7,synthetic
+H201,Refrigerator,1,120,24.0,0.35,synthetic
+H201,Electric fan,3,55,4.74,1.0,synthetic
+H201,Lighting,10,9,4.155,1.0,synthetic
+H201,Television,2,80,3.196,1.0,synthetic
+H201,Rice cooker,1,650,0.825,0.8,synthetic
+H201,Other plug loads,1,100,3.165,1.0,synthetic
+H202,Air conditioner,0,950,3.445,0.7,synthetic
+H202,Refrigerator,0,120,24.0,0.35,synthetic
+H202,Electric fan,2,55,7.021,1.0,synthetic
+H202,Lighting,7,9,6.123,1.0,synthetic
+H202,Television,1,80,3.519,1.0,synthetic
+H202,Rice cooker,1,650,1.122,0.8,synthetic
+H202,Other plug loads,1,100,3.644,1.0,synthetic
+H203,Air conditioner,1,950,8.357,0.7,synthetic
+H203,Refrigerator,1,120,24.0,0.35,synthetic
+H203,Electric fan,2,55,6.665,1.0,synthetic
+H203,Lighting,5,9,3.046,1.0,synthetic
+H203,Television,0,80,3.588,1.0,synthetic
+H203,Rice cooker,1,650,0.662,0.8,synthetic
+H203,Other plug loads,1,100,7.123,1.0,synthetic
+H204,Air conditioner,1,950,5.09,0.7,synthetic
+H204,Refrigerator,1,120,24.0,0.35,synthetic
+H204,Electric fan,1,55,4.48,1.0,synthetic
+H204,Lighting,10,9,3.316,1.0,synthetic
+H204,Television,1,80,3.424,1.0,synthetic
+H204,Rice cooker,1,650,0.552,0.8,synthetic
+H204,Other plug loads,1,100,7.275,1.0,synthetic
+H205,Air conditioner,1,950,7.395,0.7,synthetic
+H205,Refrigerator,1,120,24.0,0.35,synthetic
+H205,Electric fan,5,55,4.806,1.0,synthetic
+H205,Lighting,4,9,6.114,1.0,synthetic
+H205,Television,2,80,3.543,1.0,synthetic
+H205,Rice cooker,1,650,0.586,0.8,synthetic
+H205,Other plug loads,1,100,6.714,1.0,synthetic
+H206,Air conditioner,0,950,7.154,0.7,synthetic
+H206,Refrigerator,1,120,24.0,0.35,synthetic
+H206,Electric fan,5,55,8.773,1.0,synthetic
+H206,Lighting,9,9,5.065,1.0,synthetic
+H206,Television,0,80,3.889,1.0,synthetic
+H206,Rice cooker,1,650,0.722,0.8,synthetic
+H206,Other plug loads,1,100,3.263,1.0,synthetic
+H207,Air conditioner,0,950,3.031,0.7,synthetic
+H207,Refrigerator,1,120,24.0,0.35,synthetic
+H207,Electric fan,1,55,10.559,1.0,synthetic
+H207,Lighting,7,9,6.369,1.0,synthetic
+H207,Television,2,80,2.525,1.0,synthetic
+H207,Rice cooker,1,650,1.129,0.8,synthetic
+H207,Other plug loads,1,100,6.138,1.0,synthetic
+H208,Air conditioner,0,950,6.956,0.7,synthetic
+H208,Refrigerator,1,120,24.0,0.35,synthetic
+H208,Electric fan,4,55,4.139,1.0,synthetic
+H208,Lighting,9,9,4.801,1.0,synthetic
+H208,Television,1,80,4.771,1.0,synthetic
+H208,Rice cooker,1,650,0.542,0.8,synthetic
+H208,Other plug loads,1,100,3.807,1.0,synthetic
+H209,Air conditioner,1,950,4.29,0.7,synthetic
+H209,Refrigerator,1,120,24.0,0.35,synthetic
+H209,Electric fan,2,55,10.159,1.0,synthetic
+H209,Lighting,5,9,5.104,1.0,synthetic
+H209,Television,1,80,5.706,1.0,synthetic
+H209,Rice cooker,1,650,0.774,0.8,synthetic
+H209,Other plug loads,1,100,6.23,1.0,synthetic
+H210,Air conditioner,0,950,6.249,0.7,synthetic
+H210,Refrigerator,1,120,24.0,0.35,synthetic
+H210,Electric fan,1,55,6.64,1.0,synthetic
+H210,Lighting,8,9,4.861,1.0,synthetic
+H210,Television,1,80,4.08,1.0,synthetic
+H210,Rice cooker,1,650,1.001,0.8,synthetic
+H210,Other plug loads,1,100,3.271,1.0,synthetic
+H211,Air conditioner,0,950,7.267,0.7,synthetic
+H211,Refrigerator,1,120,24.0,0.35,synthetic
+H211,Electric fan,1,55,10.179,1.0,synthetic
+H211,Lighting,4,9,4.309,1.0,synthetic
+H211,Television,1,80,3.236,1.0,synthetic
+H211,Rice cooker,1,650,0.776,0.8,synthetic
+H211,Other plug loads,1,100,6.283,1.0,synthetic
+H212,Air conditioner,0,950,3.541,0.7,synthetic
+H212,Refrigerator,1,120,24.0,0.35,synthetic
+H212,Electric fan,5,55,4.407,1.0,synthetic
+H212,Lighting,7,9,4.597,1.0,synthetic
+H212,Television,1,80,3.211,1.0,synthetic
+H212,Rice cooker,1,650,0.523,0.8,synthetic
+H212,Other plug loads,1,100,4.124,1.0,synthetic
+H213,Air conditioner,0,950,3.559,0.7,synthetic
+H213,Refrigerator,2,120,24.0,0.35,synthetic
+H213,Electric fan,1,55,7.043,1.0,synthetic
+H213,Lighting,10,9,4.999,1.0,synthetic
+H213,Television,0,80,2.485,1.0,synthetic
+H213,Rice cooker,1,650,0.529,0.8,synthetic
+H213,Other plug loads,1,100,4.729,1.0,synthetic
+H214,Air conditioner,0,950,4.344,0.7,synthetic
+H214,Refrigerator,1,120,24.0,0.35,synthetic
+H214,Electric fan,2,55,5.178,1.0,synthetic
+H214,Lighting,8,9,5.166,1.0,synthetic
+H214,Television,2,80,5.796,1.0,synthetic
+H214,Rice cooker,1,650,0.76,0.8,synthetic
+H214,Other plug loads,1,100,7.059,1.0,synthetic
+H215,Air conditioner,1,950,8.199,0.7,synthetic
+H215,Refrigerator,1,120,24.0,0.35,synthetic
+H215,Electric fan,2,55,5.667,1.0,synthetic
+H215,Lighting,5,9,6.91,1.0,synthetic
+H215,Television,1,80,2.957,1.0,synthetic
+H215,Rice cooker,1,650,1.08,0.8,synthetic
+H215,Other plug loads,1,100,4.27,1.0,synthetic
+H216,Air conditioner,0,950,5.7,0.7,synthetic
+H216,Refrigerator,1,120,24.0,0.35,synthetic
+H216,Electric fan,3,55,5.483,1.0,synthetic
+H216,Lighting,4,9,3.273,1.0,synthetic
+H216,Television,2,80,2.4,1.0,synthetic
+H216,Rice cooker,1,650,0.85,0.8,synthetic
+H216,Other plug loads,1,100,4.13,1.0,synthetic
+H217,Air conditioner,0,950,5.386,0.7,synthetic
+H217,Refrigerator,0,120,24.0,0.35,synthetic
+H217,Electric fan,1,55,10.974,1.0,synthetic
+H217,Lighting,8,9,3.277,1.0,synthetic
+H217,Television,2,80,4.377,1.0,synthetic
+H217,Rice cooker,1,650,0.81,0.8,synthetic
+H217,Other plug loads,1,100,7.481,1.0,synthetic
+H218,Air conditioner,2,950,8.142,0.7,synthetic
+H218,Refrigerator,1,120,24.0,0.35,synthetic
+H218,Electric fan,2,55,7.695,1.0,synthetic
+H218,Lighting,9,9,5.375,1.0,synthetic
+H218,Television,1,80,4.965,1.0,synthetic
+H218,Rice cooker,1,650,1.121,0.8,synthetic
+H218,Other plug loads,1,100,6.286,1.0,synthetic
+H219,Air conditioner,0,950,5.286,0.7,synthetic
+H219,Refrigerator,1,120,24.0,0.35,synthetic
+H219,Electric fan,1,55,6.518,1.0,synthetic
+H219,Lighting,8,9,3.286,1.0,synthetic
+H219,Television,2,80,4.171,1.0,synthetic
+H219,Rice cooker,1,650,0.754,0.8,synthetic
+H219,Other plug loads,1,100,6.075,1.0,synthetic
+H220,Air conditioner,0,950,5.374,0.7,synthetic
+H220,Refrigerator,1,120,24.0,0.35,synthetic
+H220,Electric fan,1,55,10.348,1.0,synthetic
+H220,Lighting,8,9,6.808,1.0,synthetic
+H220,Television,0,80,4.121,1.0,synthetic
+H220,Rice cooker,1,650,0.97,0.8,synthetic
+H220,Other plug loads,1,100,5.219,1.0,synthetic
+H221,Air conditioner,1,950,8.182,0.7,synthetic
+H221,Refrigerator,1,120,24.0,0.35,synthetic
+H221,Electric fan,2,55,10.419,1.0,synthetic
+H221,Lighting,3,9,6.96,1.0,synthetic
+H221,Television,2,80,4.005,1.0,synthetic
+H221,Rice cooker,1,650,0.868,0.8,synthetic
+H221,Other plug loads,1,100,4.755,1.0,synthetic
+H222,Air conditioner,0,950,4.925,0.7,synthetic
+H222,Refrigerator,1,120,24.0,0.35,synthetic
+H222,Electric fan,3,55,8.921,1.0,synthetic
+H222,Lighting,7,9,6.224,1.0,synthetic
+H222,Television,1,80,5.591,1.0,synthetic
+H222,Rice cooker,1,650,0.787,0.8,synthetic
+H222,Other plug loads,1,100,8.587,1.0,synthetic
+H223,Air conditioner,1,950,7.539,0.7,synthetic
+H223,Refrigerator,2,120,24.0,0.35,synthetic
+H223,Electric fan,5,55,7.15,1.0,synthetic
+H223,Lighting,4,9,3.959,1.0,synthetic
+H223,Television,2,80,2.432,1.0,synthetic
+H223,Rice cooker,1,650,0.74,0.8,synthetic
+H223,Other plug loads,1,100,6.555,1.0,synthetic
+H224,Air conditioner,0,950,4.353,0.7,synthetic
+H224,Refrigerator,1,120,24.0,0.35,synthetic
+H224,Electric fan,5,55,6.825,1.0,synthetic
+H224,Lighting,5,9,4.186,1.0,synthetic
+H224,Television,0,80,2.981,1.0,synthetic
+H224,Rice cooker,1,650,0.636,0.8,synthetic
+H224,Other plug loads,1,100,7.369,1.0,synthetic
+H225,Air conditioner,0,950,7.812,0.7,synthetic
+H225,Refrigerator,1,120,24.0,0.35,synthetic
+H225,Electric fan,1,55,5.421,1.0,synthetic
+H225,Lighting,9,9,5.133,1.0,synthetic
+H225,Television,1,80,2.596,1.0,synthetic
+H225,Rice cooker,1,650,0.981,0.8,synthetic
+H225,Other plug loads,1,100,6.923,1.0,synthetic
+H226,Air conditioner,0,950,4.362,0.7,synthetic
+H226,Refrigerator,0,120,24.0,0.35,synthetic
+H226,Electric fan,4,55,8.799,1.0,synthetic
+H226,Lighting,5,9,3.269,1.0,synthetic
+H226,Television,2,80,2.794,1.0,synthetic
+H226,Rice cooker,1,650,0.603,0.8,synthetic
+H226,Other plug loads,1,100,4.09,1.0,synthetic
+H227,Air conditioner,0,950,5.224,0.7,synthetic
+H227,Refrigerator,1,120,24.0,0.35,synthetic
+H227,Electric fan,4,55,10.474,1.0,synthetic
+H227,Lighting,7,9,6.0,1.0,synthetic
+H227,Television,1,80,5.636,1.0,synthetic
+H227,Rice cooker,1,650,1.086,0.8,synthetic
+H227,Other plug loads,1,100,8.938,1.0,synthetic
+H228,Air conditioner,0,950,5.633,0.7,synthetic
+H228,Refrigerator,1,120,24.0,0.35,synthetic
+H228,Electric fan,2,55,5.353,1.0,synthetic
+H228,Lighting,10,9,6.625,1.0,synthetic
+H228,Television,1,80,3.581,1.0,synthetic
+H228,Rice cooker,1,650,0.547,0.8,synthetic
+H228,Other plug loads,1,100,3.212,1.0,synthetic
+H229,Air conditioner,0,950,6.664,0.7,synthetic
+H229,Refrigerator,1,120,24.0,0.35,synthetic
+H229,Electric fan,3,55,6.15,1.0,synthetic
+H229,Lighting,10,9,4.999,1.0,synthetic
+H229,Television,2,80,2.397,1.0,synthetic
+H229,Rice cooker,1,650,0.945,0.8,synthetic
+H229,Other plug loads,1,100,6.654,1.0,synthetic
+H230,Air conditioner,0,950,5.63,0.7,synthetic
+H230,Refrigerator,1,120,24.0,0.35,synthetic
+H230,Electric fan,2,55,5.951,1.0,synthetic
+H230,Lighting,5,9,4.938,1.0,synthetic
+H230,Television,1,80,2.624,1.0,synthetic
+H230,Rice cooker,1,650,0.946,0.8,synthetic
+H230,Other plug loads,1,100,5.385,1.0,synthetic
+H231,Air conditioner,2,950,8.903,0.7,synthetic
+H231,Refrigerator,1,120,24.0,0.35,synthetic
+H231,Electric fan,2,55,4.106,1.0,synthetic
+H231,Lighting,8,9,3.864,1.0,synthetic
+H231,Television,1,80,4.304,1.0,synthetic
+H231,Rice cooker,1,650,0.62,0.8,synthetic
+H231,Other plug loads,1,100,4.43,1.0,synthetic
+H232,Air conditioner,0,950,4.284,0.7,synthetic
+H232,Refrigerator,1,120,24.0,0.35,synthetic
+H232,Electric fan,3,55,10.083,1.0,synthetic
+H232,Lighting,10,9,4.507,1.0,synthetic
+H232,Television,1,80,4.293,1.0,synthetic
+H232,Rice cooker,1,650,1.02,0.8,synthetic
+H232,Other plug loads,1,100,7.905,1.0,synthetic
+H233,Air conditioner,1,950,7.999,0.7,synthetic
+H233,Refrigerator,0,120,24.0,0.35,synthetic
+H233,Electric fan,3,55,9.043,1.0,synthetic
+H233,Lighting,6,9,5.348,1.0,synthetic
+H233,Television,0,80,4.291,1.0,synthetic
+H233,Rice cooker,1,650,0.97,0.8,synthetic
+H233,Other plug loads,1,100,7.929,1.0,synthetic
+H234,Air conditioner,0,950,6.751,0.7,synthetic
+H234,Refrigerator,0,120,24.0,0.35,synthetic
+H234,Electric fan,5,55,4.424,1.0,synthetic
+H234,Lighting,6,9,5.373,1.0,synthetic
+H234,Television,0,80,3.603,1.0,synthetic
+H234,Rice cooker,1,650,0.793,0.8,synthetic
+H234,Other plug loads,1,100,7.314,1.0,synthetic
+H235,Air conditioner,1,950,5.656,0.7,synthetic
+H235,Refrigerator,1,120,24.0,0.35,synthetic
+H235,Electric fan,2,55,6.005,1.0,synthetic
+H235,Lighting,6,9,3.148,1.0,synthetic
+H235,Television,2,80,3.767,1.0,synthetic
+H235,Rice cooker,1,650,1.091,0.8,synthetic
+H235,Other plug loads,1,100,7.361,1.0,synthetic
+H236,Air conditioner,0,950,8.527,0.7,synthetic
+H236,Refrigerator,1,120,24.0,0.35,synthetic
+H236,Electric fan,4,55,4.411,1.0,synthetic
+H236,Lighting,3,9,3.722,1.0,synthetic
+H236,Television,2,80,5.455,1.0,synthetic
+H236,Rice cooker,1,650,0.98,0.8,synthetic
+H236,Other plug loads,1,100,5.412,1.0,synthetic
+H237,Air conditioner,0,950,4.743,0.7,synthetic
+H237,Refrigerator,1,120,24.0,0.35,synthetic
+H237,Electric fan,1,55,6.43,1.0,synthetic
+H237,Lighting,6,9,6.197,1.0,synthetic
+H237,Television,0,80,4.265,1.0,synthetic
+H237,Rice cooker,1,650,0.72,0.8,synthetic
+H237,Other plug loads,1,100,4.414,1.0,synthetic
+H238,Air conditioner,0,950,3.097,0.7,synthetic
+H238,Refrigerator,0,120,24.0,0.35,synthetic
+H238,Electric fan,1,55,9.636,1.0,synthetic
+H238,Lighting,9,9,3.379,1.0,synthetic
+H238,Television,0,80,2.464,1.0,synthetic
+H238,Rice cooker,1,650,0.972,0.8,synthetic
+H238,Other plug loads,1,100,6.638,1.0,synthetic
+H239,Air conditioner,0,950,5.242,0.7,synthetic
+H239,Refrigerator,1,120,24.0,0.35,synthetic
+H239,Electric fan,4,55,8.115,1.0,synthetic
+H239,Lighting,10,9,4.193,1.0,synthetic
+H239,Television,0,80,2.189,1.0,synthetic
+H239,Rice cooker,1,650,1.027,0.8,synthetic
+H239,Other plug loads,1,100,8.192,1.0,synthetic
+H240,Air conditioner,0,950,7.45,0.7,synthetic
+H240,Refrigerator,2,120,24.0,0.35,synthetic
+H240,Electric fan,5,55,5.35,1.0,synthetic
+H240,Lighting,9,9,4.97,1.0,synthetic
+H240,Television,2,80,5.819,1.0,synthetic
+H240,Rice cooker,1,650,1.15,0.8,synthetic
+H240,Other plug loads,1,100,5.465,1.0,synthetic
+H241,Air conditioner,1,950,8.152,0.7,synthetic
+H241,Refrigerator,1,120,24.0,0.35,synthetic
+H241,Electric fan,4,55,7.93,1.0,synthetic
+H241,Lighting,6,9,4.784,1.0,synthetic
+H241,Television,2,80,5.426,1.0,synthetic
+H241,Rice cooker,1,650,0.553,0.8,synthetic
+H241,Other plug loads,1,100,8.388,1.0,synthetic
+H242,Air conditioner,0,950,5.499,0.7,synthetic
+H242,Refrigerator,1,120,24.0,0.35,synthetic
+H242,Electric fan,3,55,8.227,1.0,synthetic
+H242,Lighting,8,9,5.12,1.0,synthetic
+H242,Television,1,80,3.672,1.0,synthetic
+H242,Rice cooker,1,650,1.046,0.8,synthetic
+H242,Other plug loads,1,100,3.116,1.0,synthetic
+H243,Air conditioner,2,950,7.118,0.7,synthetic
+H243,Refrigerator,1,120,24.0,0.35,synthetic
+H243,Electric fan,5,55,8.702,1.0,synthetic
+H243,Lighting,7,9,3.497,1.0,synthetic
+H243,Television,1,80,2.687,1.0,synthetic
+H243,Rice cooker,1,650,0.89,0.8,synthetic
+H243,Other plug loads,1,100,3.271,1.0,synthetic
+H244,Air conditioner,1,950,6.659,0.7,synthetic
+H244,Refrigerator,0,120,24.0,0.35,synthetic
+H244,Electric fan,3,55,6.683,1.0,synthetic
+H244,Lighting,6,9,5.422,1.0,synthetic
+H244,Television,1,80,2.734,1.0,synthetic
+H244,Rice cooker,1,650,0.827,0.8,synthetic
+H244,Other plug loads,1,100,7.752,1.0,synthetic
+H245,Air conditioner,0,950,7.74,0.7,synthetic
+H245,Refrigerator,0,120,24.0,0.35,synthetic
+H245,Electric fan,2,55,9.996,1.0,synthetic
+H245,Lighting,9,9,4.31,1.0,synthetic
+H245,Television,2,80,2.676,1.0,synthetic
+H245,Rice cooker,1,650,0.67,0.8,synthetic
+H245,Other plug loads,1,100,3.975,1.0,synthetic
+H246,Air conditioner,0,950,7.2,0.7,synthetic
+H246,Refrigerator,1,120,24.0,0.35,synthetic
+H246,Electric fan,2,55,10.445,1.0,synthetic
+H246,Lighting,8,9,3.392,1.0,synthetic
+H246,Television,2,80,4.817,1.0,synthetic
+H246,Rice cooker,1,650,0.824,0.8,synthetic
+H246,Other plug loads,1,100,7.928,1.0,synthetic
+H247,Air conditioner,0,950,3.714,0.7,synthetic
+H247,Refrigerator,1,120,24.0,0.35,synthetic
+H247,Electric fan,2,55,7.035,1.0,synthetic
+H247,Lighting,10,9,4.259,1.0,synthetic
+H247,Television,1,80,5.022,1.0,synthetic
+H247,Rice cooker,1,650,0.857,0.8,synthetic
+H247,Other plug loads,1,100,6.13,1.0,synthetic
+H248,Air conditioner,0,950,5.994,0.7,synthetic
+H248,Refrigerator,1,120,24.0,0.35,synthetic
+H248,Electric fan,3,55,5.5,1.0,synthetic
+H248,Lighting,4,9,5.153,1.0,synthetic
+H248,Television,1,80,5.263,1.0,synthetic
+H248,Rice cooker,1,650,1.164,0.8,synthetic
+H248,Other plug loads,1,100,6.276,1.0,synthetic
+H249,Air conditioner,0,950,6.873,0.7,synthetic
+H249,Refrigerator,1,120,24.0,0.35,synthetic
+H249,Electric fan,3,55,9.452,1.0,synthetic
+H249,Lighting,7,9,3.264,1.0,synthetic
+H249,Television,1,80,5.08,1.0,synthetic
+H249,Rice cooker,1,650,1.059,0.8,synthetic
+H249,Other plug loads,1,100,7.299,1.0,synthetic
+H250,Air conditioner,0,950,5.557,0.7,synthetic
+H250,Refrigerator,1,120,24.0,0.35,synthetic
+H250,Electric fan,2,55,5.633,1.0,synthetic
+H250,Lighting,9,9,5.759,1.0,synthetic
+H250,Television,2,80,5.155,1.0,synthetic
+H250,Rice cooker,1,650,0.763,0.8,synthetic
+H250,Other plug loads,1,100,8.12,1.0,synthetic
